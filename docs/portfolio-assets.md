@@ -1,6 +1,6 @@
 # Portfolio asset provenance
 
-Reviewed on 2026-10-20. The app screenshots and CV PDFs are supplied assets, copied without editing. Screenshots illustrate the app UI; dated test runs provide execution evidence separately.
+App screenshots reviewed on 2026-10-20; CV PDFs refreshed on 2026-11-30 from the owner-supplied files dated 2026-11-26. These are supplied assets, copied without editing. Screenshots illustrate the app UI; dated test runs provide execution evidence separately.
 
 ## App screenshots
 
@@ -24,16 +24,16 @@ The owner identified the external drive root as the source of the current PDFs:
 
 | Supplied file | Public download | Pages | Bytes |
 | --- | --- | --- | --- |
-| `ilker Sevim Resume(CV) Flutter - Optimized.pdf` | [`ilker-sevim-flutter.pdf`](../public/cv/ilker-sevim-flutter.pdf) | 3 | 1,982,532 |
-| `ilker Sevim Resume(CV) iOS - Optimized.pdf` | [`ilker-sevim-ios.pdf`](../public/cv/ilker-sevim-ios.pdf) | 3 | 1,982,393 |
+| `ilker Sevim Resume(CV) Flutter - Optimized.pdf` | [`ilker-sevim-flutter.pdf`](../public/cv/ilker-sevim-flutter.pdf) | 3 | 1,984,198 |
+| `ilker Sevim Resume(CV) iOS - Optimized.pdf` | [`ilker-sevim-ios.pdf`](../public/cv/ilker-sevim-ios.pdf) | 3 | 1,984,019 |
 
 Public-content review: all six pages were rendered and visually inspected. The PDFs contain professional contact details, including a phone number, education results and certificate/license identifiers as supplied. No street address, birth date, government identity document, credential, embedded attachment or automatic JavaScript action was found. Neither file is encrypted. Both documents rendered legibly without clipped text.
 
-The download links were clicked in the production preview. Both returned `200 application/pdf`; the downloaded bytes matched the supplied originals and the committed copies:
+Both download URLs were checked in the production preview on 2026-11-30. Both returned `200 application/pdf`; the downloaded bytes matched the supplied originals, public assets and production build:
 
 ```text
-25884cd0a4f4d28a717519d9e29fe1049dc3966742e9568e37a7fdfb077e49eb  public/cv/ilker-sevim-flutter.pdf
-d0336228df8a35c718d72626f6530d8bb067a2f861295f58b8b8955a5d8dd08c  public/cv/ilker-sevim-ios.pdf
+82fc10fbe2202e4bcc1b35f1c5096416a24c0d5b1caa6a7f25d9bcfffa1820a6  public/cv/ilker-sevim-flutter.pdf
+8bd872a0c9792309f88ac87ce878656961628337630e2875e95bf89dae4bdc69  public/cv/ilker-sevim-ios.pdf
 ```
 
 The site copy follows the owner's requested career distinctions: 1.5 years of commercial Flutter work and a separate 3 years of personal development; professional Swift/UIKit/Objective-C work; portfolio Swift Concurrency; personal Android and React projects. WebRTC and audio/video experience is an owner-provided career fact. The PDFs were not rewritten to add or change those statements.
