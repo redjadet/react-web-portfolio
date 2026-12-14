@@ -49,7 +49,8 @@ describe('App integration', () => {
     expect(screen.getByRole('navigation', { name: 'Primary' })).toBeInTheDocument()
     expect(screen.getByRole('link', { name: getMessages('en').nav.work })).toBeInTheDocument()
 
-    await user.click(screen.getByRole('button', { name: 'العربية' }))
+    await user.click(screen.getByRole('button', { name: /EN\s*Language: English/ }))
+    await user.click(screen.getByRole('button', { name: /العربية/ }))
 
     await waitFor(() => {
       expect(document.documentElement.lang).toBe('ar')
