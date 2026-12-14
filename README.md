@@ -6,7 +6,7 @@
 [![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)](https://vite.dev/)
 [![Node.js 24](https://img.shields.io/badge/Node.js-24-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org/)
 
-Professional website for İlker Sevim, Senior Mobile Engineer (Flutter & native iOS). Live at [ilkersevim.github.io](https://ilkersevim.github.io/). It leads with a hiring summary, Flutter and iOS CV downloads and a professional-experience timeline, followed by project cards with expandable technical details, published Dart packages and grouped skills. Android and React are personal portfolio projects. Available for remote, hybrid (Istanbul) and contract roles.
+Professional website for İlker Sevim, Senior Mobile Engineer (Flutter & native iOS). Live at [ilkersevim.github.io](https://ilkersevim.github.io/). It leads with a hiring summary, Flutter and iOS CV downloads and a professional-experience timeline, followed by project cards with expandable technical details, published Dart packages and grouped skills. His Android experience includes the Carrefour app in Java at AMVG, Java/JNI integrations at Triodor and Kotlin platform channels in Flutter. The Jetpack Compose demo and React portfolio are personal projects. Available for remote, hybrid (Istanbul) and contract roles.
 
 ![İlker Sevim — Senior Mobile Engineer, Flutter & Native iOS](public/og.png)
 

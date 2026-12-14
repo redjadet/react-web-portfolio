@@ -101,14 +101,14 @@ export const tr: UiStrings = {
     title: "Hakkımda",
     paragraphs: [
       "İstanbul’da yaşayan bir mobil yazılım mühendisiyim. Bankacılık, ödeme, telekom ve güvenli iletişim ürünlerinde çalıştım. Flutter ile 1,5 yıl ticari deneyimim var. Kişisel Flutter çalışmalarım 3 yıllık bir dönemi kapsıyor.",
-      "Profesyonel Apple deneyimim Swift, UIKit ve Objective-C ile WebRTC ve ses/video geliştirmeyi kapsıyor. Açık Apple portfolyomda SwiftUI, SwiftData ve Swift Concurrency çalışmalarım yer alıyor. Android ve React projelerim kişisel portfolyo çalışmaları.",
+      "iOS uygulamalarında Swift, UIKit, Objective-C ve WebRTC kullandım. AMVG’de Carrefour’un Android uygulamasını Java ile geliştirdim. Triodor’da Java ve JNI ile Android özelliklerini Qt/QML uygulamalarına entegre ettim. Kişisel projelerimde SwiftUI, SwiftData, Swift Concurrency, Jetpack Compose ve React kullanıyorum.",
       "Mobil ekiplere liderlik yaptım, geliştiricilere mentorluk verdim, derleme ve yayın süreçlerini otomatikleştirdim. Cursor ve Codex ile çalışırken değişiklikleri sınırlı tutuyor, kodu inceliyor ve sonucu testlerle doğruluyorum.",
     ],
     location: "Konum",
     arrangements: "Çalışma düzeni",
     education: "Eğitim",
     educationValue:
-      "Bilgisayar Mühendisliği Lisans · Işık Üniversitesi · 2006–2010\nMBA · Maltepe Üniversitesi · 2012–2014",
+      "Bilgisayar Mühendisliği Lisans · Işık Üniversitesi · 2006–2011\nMBA · Maltepe Üniversitesi · 2012–2014",
   },
   contact: {
     emailMe: "E-posta gönder",

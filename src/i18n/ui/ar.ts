@@ -101,14 +101,14 @@ export const ar: UiStrings = {
     title: "نبذة والتعليم",
     paragraphs: [
       "أنا مهندس تطبيقات جوال في إسطنبول، عملت في البنوك والمدفوعات والاتصالات والتواصل الآمن. لدي سنة ونصف من الخبرة التجارية في Flutter. يمتد عملي الشخصي في Flutter على ثلاث سنوات.",
-      "تشمل خبرتي المهنية في Apple كلاً من Swift وUIKit وObjective-C وWebRTC وتطوير الصوت والفيديو. يعرض ملف أعمال Apple تطبيقات SwiftUI وSwiftData وSwift Concurrency. مشاريع Android وReact شخصية.",
+      "طوّرت تطبيقات iOS باستخدام Swift وUIKit وObjective-C وWebRTC. في AMVG طوّرت تطبيق Carrefour لنظام Android بلغة Java. وفي Triodor دمجت ميزات Android في تطبيقات Qt/QML باستخدام Java وJNI. أستخدم SwiftUI وSwiftData وSwift Concurrency وJetpack Compose وReact في مشاريعي الشخصية.",
       "قدت فرق تطوير الجوال، وأرشدت المهندسين وأتمتت البناء والنشر. مع Cursor وCodex أحدد نطاق التغييرات، وأراجع الكود وأتحقق من النتائج بالاختبارات.",
     ],
     location: "الموقع",
     arrangements: "ترتيبات العمل",
     education: "التعليم",
     educationValue:
-      "بكالوريوس هندسة الحاسوب · جامعة إيشيق · 2006–2010\nماجستير إدارة أعمال · جامعة مالتبه · 2012–2014",
+      "بكالوريوس هندسة الحاسوب · جامعة إيشيق · 2006–2011\nماجستير إدارة أعمال · جامعة مالتبه · 2012–2014",
   },
   contact: {
     emailMe: "راسلني",

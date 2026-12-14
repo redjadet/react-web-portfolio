@@ -101,14 +101,14 @@ export const es: UiStrings = {
     title: "Acerca de mí y formación",
     paragraphs: [
       "Soy ingeniero móvil en Estambul, con experiencia en banca, pagos, telecomunicaciones y comunicaciones seguras. Tengo 1,5 años de experiencia comercial con Flutter. Mi trabajo personal con Flutter abarca 3 años.",
-      "Mi experiencia profesional en Apple incluye Swift, UIKit, Objective-C, WebRTC y desarrollo de audio/vídeo. Mi portfolio Apple muestra SwiftUI, SwiftData y Swift Concurrency. Android y React son proyectos personales.",
+      "He desarrollado aplicaciones para iOS con Swift, UIKit, Objective-C y WebRTC. En AMVG desarrollé la aplicación de Carrefour para Android en Java. En Triodor integré funciones de Android en aplicaciones Qt/QML mediante Java y JNI. En mis proyectos personales utilizo SwiftUI, SwiftData, Swift Concurrency, Jetpack Compose y React.",
       "He liderado equipos móviles, formado a ingenieros y automatizado compilaciones y publicaciones. Con Cursor y Codex, acoto los cambios, reviso el código y verifico los resultados con pruebas.",
     ],
     location: "Ubicación",
     arrangements: "Modalidad de trabajo",
     education: "Formación",
     educationValue:
-      "Licenciatura en Ingeniería Informática · Universidad Işık · 2006–2010\nMBA · Universidad Maltepe · 2012–2014",
+      "Licenciatura en Ingeniería Informática · Universidad Işık · 2006–2011\nMBA · Universidad Maltepe · 2012–2014",
   },
   contact: {
     emailMe: "Enviarme un correo",

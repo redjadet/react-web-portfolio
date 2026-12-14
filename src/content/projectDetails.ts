@@ -42,7 +42,7 @@ export const detailsEn: Details = {
     decision:
       'Read the latest bookmark state inside a Room transaction after the response arrives; keep bookmarks local and expose updates through Flow.',
     implementation:
-      'Room persists the cached feed and bookmarks, a caching repository merges network results inside a transaction, Hilt provides dependencies, Retrofit handles networking and Compose renders the UI. This is a personal portfolio project; my commercial Android experience is native Java at AMVG plus Kotlin Platform Channels in Flutter apps.',
+      'Room persists the cached feed and bookmarks, a caching repository merges network results inside a transaction, Hilt provides dependencies, Retrofit handles networking and Compose renders the UI. I built this Kotlin and Jetpack Compose demo as a personal project. My professional Android work includes Java at AMVG, Java/JNI at Triodor and Kotlin integrations in Flutter.',
     regression:
       'Repository tests cover the race, instrumented tests cover the offline feed and deep links, and Room tests cover persistent CRUD.',
     verification:
@@ -93,7 +93,7 @@ export const detailsTr: Details = {
     decision:
       'Yanıt geldikten sonra en güncel yer imi durumunu bir Room işleminin içinde oku; yer imlerini yerelde tut ve güncellemeleri Flow ile sun.',
     implementation:
-      'Room önbelleğe alınmış akışı ve yer imlerini saklar, önbellekli repository ağ sonuçlarını bir işlem içinde birleştirir; bağımlılıkları Hilt, ağı Retrofit sağlar ve arayüzü Compose çizer. Bu kişisel bir portfolyo projesidir; ticari Android deneyimim AMVG’de native Java ve Flutter uygulamalarındaki Kotlin Platform Channel’lardır.',
+      'Room önbelleğe alınmış akışı ve yer imlerini saklar, önbellekli repository ağ sonuçlarını bir işlem içinde birleştirir; bağımlılıkları Hilt, ağı Retrofit sağlar ve arayüzü Compose çizer. Bu demoyu kişisel bir proje olarak Kotlin ve Jetpack Compose ile geliştirdim. Profesyonel Android çalışmalarımda AMVG’de Java, Triodor’da Java/JNI ve Flutter entegrasyonlarında Kotlin kullandım.',
     regression:
       'Repository testleri eşzamanlılık sorununu, enstrümanlı testler çevrimdışı akışı ve deep link’leri, Room testleri kalıcı CRUD’u kapsar.',
     verification:

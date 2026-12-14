@@ -101,14 +101,14 @@ export const zh: UiStrings = {
     title: "关于我与教育背景",
     paragraphs: [
       "我是居住在伊斯坦布尔的移动工程师，曾从事银行、支付、电信和安全通信产品开发。我有 1.5 年 Flutter 商业开发经验。我的个人 Flutter 项目实践跨度为 3 年。",
-      "我的 Apple 专业经验涵盖 Swift、UIKit、Objective-C，以及 WebRTC 和音视频开发。公开 Apple 作品集展示 SwiftUI、SwiftData 和 Swift Concurrency 实践。Android 与 React 属于个人作品。",
+      "我使用 Swift、UIKit、Objective-C 和 WebRTC 开发过 iOS 应用。在 AMVG，我用 Java 开发了 Carrefour 的 Android 应用。在 Triodor，我通过 Java 和 JNI 将 Android 功能集成到 Qt/QML 应用中。我的个人项目使用了 SwiftUI、SwiftData、Swift Concurrency、Jetpack Compose 和 React。",
       "我曾带领移动团队、指导工程师并自动化构建和发布。使用 Cursor 与 Codex 时，我限定变更范围、审查代码，并通过测试验证结果。",
     ],
     location: "地点",
     arrangements: "工作方式",
     education: "教育背景",
     educationValue:
-      "计算机工程学士 · Işık 大学 · 2006–2010\n工商管理硕士 · Maltepe 大学 · 2012–2014",
+      "计算机工程学士 · Işık 大学 · 2006–2011\n工商管理硕士 · Maltepe 大学 · 2012–2014",
   },
   contact: {
     emailMe: "给我发邮件",

@@ -101,14 +101,14 @@ export const ja: UiStrings = {
     title: "自己紹介と学歴",
     paragraphs: [
       "イスタンブール在住のモバイルエンジニアです。銀行、決済、通信、安全なコミュニケーション分野で働いてきました。Flutter の商用開発経験は 1.5 年です。個人での Flutter 開発は 3 年間にわたります。",
-      "Apple の実務経験は Swift・UIKit・Objective-C に加え、WebRTC と音声・映像開発を含みます。公開 Apple ポートフォリオでは SwiftUI・SwiftData・Swift Concurrency を実践しています。Android と React は個人プロジェクトです。",
+      "Swift、UIKit、Objective-C、WebRTC を使った iOS アプリの開発経験があります。AMVG では Carrefour の Android アプリを Java で開発し、Triodor では Java と JNI を使って Qt/QML アプリに Android の機能を組み込みました。個人プロジェクトでは SwiftUI、SwiftData、Swift Concurrency、Jetpack Compose、React を使っています。",
       "モバイルチームのリード、メンタリング、ビルド・リリースの自動化を経験しました。Cursor と Codex を使う際も変更範囲を絞り、コードをレビューし、テストで結果を検証します。",
     ],
     location: "所在地",
     arrangements: "勤務形態",
     education: "学歴",
     educationValue:
-      "コンピュータ工学学士 · Işık 大学 · 2006–2010\nMBA · Maltepe 大学 · 2012–2014",
+      "コンピュータ工学学士 · Işık 大学 · 2006–2011\nMBA · Maltepe 大学 · 2012–2014",
   },
   contact: {
     emailMe: "メールする",

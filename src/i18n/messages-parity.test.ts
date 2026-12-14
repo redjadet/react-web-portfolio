@@ -42,6 +42,17 @@ describe('i18n message key parity', () => {
     }
   })
 
+  it.each(LOCALES)('keeps the education dates and Android work history consistent in %s', (locale) => {
+    const { about } = getMessages(locale)
+    expect(about.educationValue).toContain('2006–2011')
+    expect(about.educationValue).toContain('2012–2014')
+
+    const bio = about.paragraphs.join(' ')
+    for (const term of ['AMVG', 'Java', 'Triodor', 'JNI', 'Jetpack Compose']) {
+      expect(bio).toContain(term)
+    }
+  })
+
   it('requires non-empty string leaves for every locale', () => {
     for (const locale of LOCALES) {
       const messages = getMessages(locale)

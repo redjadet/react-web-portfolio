@@ -1,6 +1,6 @@
 # Portfolio asset provenance
 
-App screenshots reviewed on 2026-10-20; CV PDFs refreshed on 2026-11-30 from the owner-supplied files dated 2026-11-26. These are supplied assets, copied without editing. Screenshots illustrate the app UI; dated test runs provide execution evidence separately.
+The CVs use the owner-supplied English PDFs dated 2026-11-26. On 2026-12-14, the public copies were updated to show the verified Işık University graduation year and omit grades.
 
 ## App screenshots
 
@@ -17,23 +17,23 @@ The live demo has no deep link to the social feed (`/#/social-feed-demo` falls b
 
 ## CV downloads
 
-The owner identified the external drive root as the source of the current PDFs:
+The source filenames below identify the originals. Sizes and hashes refer to the revised public files.
 
 | Supplied file | Public download | Pages | Bytes |
 | --- | --- | --- | --- |
-| `ilker Sevim Resume(CV) Flutter - Optimized.pdf` | [`ilker-sevim-flutter.pdf`](../public/cv/ilker-sevim-flutter.pdf) | 3 | 1,984,198 |
-| `ilker Sevim Resume(CV) iOS - Optimized.pdf` | [`ilker-sevim-ios.pdf`](../public/cv/ilker-sevim-ios.pdf) | 3 | 1,984,019 |
+| `ilker Sevim Resume(CV) Flutter - Optimized.pdf` | [`ilker-sevim-flutter.pdf`](../public/cv/ilker-sevim-flutter.pdf) | 3 | 1,980,989 |
+| `ilker Sevim Resume(CV) iOS - Optimized.pdf` | [`ilker-sevim-ios.pdf`](../public/cv/ilker-sevim-ios.pdf) | 3 | 1,980,854 |
 
-Public-content review: all six pages were rendered and visually inspected. The PDFs contain professional contact details, including a phone number, education results and certificate/license identifiers as supplied. No street address, birth date, government identity document, credential, embedded attachment or automatic JavaScript action was found. Neither file is encrypted. Both documents rendered legibly without clipped text.
+Both CVs list Işık University (2006–2011) and Maltepe University (2012–2014). All six pages were visually checked. The education edits preserve the original layout and link destinations. The public files include the supplied professional contact details and certificate identifiers.
 
-Both download URLs were checked in the production preview on 2026-11-30. Both returned `200 application/pdf`; the downloaded bytes matched the supplied originals, public assets and production build:
+Check both download links against these SHA-256 hashes after building the site.
 
 ```text
-82fc10fbe2202e4bcc1b35f1c5096416a24c0d5b1caa6a7f25d9bcfffa1820a6  public/cv/ilker-sevim-flutter.pdf
-8bd872a0c9792309f88ac87ce878656961628337630e2875e95bf89dae4bdc69  public/cv/ilker-sevim-ios.pdf
+f446fd551b5ac18ca21e6d4d4af3e17cac22915092f22297d1706d3d82578912  public/cv/ilker-sevim-flutter.pdf
+c7192bf441d6bb12262f8433083f35660dad15ae27d70735936be5226e0fd2ef  public/cv/ilker-sevim-ios.pdf
 ```
 
-The site copy follows the owner's requested career distinctions: 1.5 years of commercial Flutter work and a separate 3 years of personal development; professional Swift/UIKit/Objective-C work; portfolio Swift Concurrency; personal Android and React projects. WebRTC and audio/video experience is an owner-provided career fact. The PDFs were not rewritten to add or change those statements.
+Professional Android experience includes Java at AMVG, Java/JNI at Triodor and Kotlin platform integrations in Flutter. The Jetpack Compose demo and React projects are personal work. The site reports 1.5 years of commercial Flutter experience and 3 years of personal Flutter development separately.
 
 ## Sharing image and website captures
 

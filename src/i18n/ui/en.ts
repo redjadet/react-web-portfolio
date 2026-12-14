@@ -101,14 +101,14 @@ export const en: UiStrings = {
     title: "About & education",
     paragraphs: [
       "I am a mobile engineer in Istanbul, with professional experience in banking, payments, telecom and secure communications. I have 1.5 years of commercial Flutter experience. My personal Flutter work spans 3 years.",
-      "My professional Apple work uses Swift, UIKit and Objective-C, alongside WebRTC and audio/video development. My public Apple portfolio demonstrates SwiftUI, SwiftData and Swift Concurrency; Android and React are personal portfolio projects.",
+      "I’ve built iOS apps with Swift, UIKit, Objective-C and WebRTC. At AMVG I developed the Carrefour Android app in Java. At Triodor I integrated Android features into Qt/QML apps using Java and JNI. My personal projects explore SwiftUI, SwiftData, Swift Concurrency, Jetpack Compose and React.",
       "I have led mobile development, mentored engineers and automated builds and releases. With Cursor and Codex, I keep changes scoped, review the code and verify the result with tests.",
     ],
     location: "Location",
     arrangements: "Working arrangements",
     education: "Education",
     educationValue:
-      "BSc Computer Engineering · Işık University · 2006–2010\nMBA · Maltepe University · 2012–2014",
+      "BSc Computer Engineering · Işık University · 2006–2011\nMBA · Maltepe University · 2012–2014",
   },
   contact: {
     emailMe: "Email me",
