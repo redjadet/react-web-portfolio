@@ -1,598 +1,107 @@
-export type SkillGroup = { id: string; title: string; items: string[] }
+import type { Locale } from '../i18n/locale'
 
-export const skillGroupsEn: SkillGroup[] = [
-  {
-    id: 'flutter',
-    title: 'Flutter & Dart',
-    items: [
-      'BLoC / Cubit · Clean Architecture',
-      'Responsive and adaptive UI',
-      'Swift / Kotlin platform integration',
-    ],
-  },
-  {
-    "id": "native",
-    "title": "Apple · professional & portfolio",
-    "items": [
-      "Professional: Swift · UIKit · Objective-C",
-      "Portfolio: SwiftUI · SwiftData · Swift Concurrency",
-      "iOS · iPadOS · macOS · watchOS · tvOS"
-    ]
-  },
-  {
-    "id": "android",
-    "title": "Android · personal portfolio",
-    "items": [
-      "Kotlin · Jetpack Compose",
-      "Coroutines / Flow · Room",
-      "Hilt · Retrofit"
-    ]
-  },
-  {
-    id: 'web',
-    title: "React · personal portfolio",
-    items: [
-      'React · TypeScript · Vite',
-      'HTML / CSS · CSS Modules',
-      'Responsive and accessible UI',
-    ],
-  },
-  {
-    id: 'architecture',
-    title: 'Architecture & data',
-    items: [
-      'Modular features · Dependency injection',
-      'REST APIs · Offline caching',
-      'Firebase · Supabase',
-    ],
-  },
-  {
-    id: 'quality',
-    title: 'Quality & delivery',
-    items: [
-      'Unit · UI · Widget · Integration tests',
-      'GitHub Actions · Fastlane',
-      'App Store & Google Play workflows',
-    ],
-  },
-  {
-    id: 'ai',
-    title: 'AI-assisted development',
-    items: [
-      'Cursor · Codex · Reusable AI skills',
-      'Scoped changes and architecture review',
-      'Human code review and test verification',
-    ],
-  },
-]
+export type SkillGroup = { id: string; title: string; note: string; items: string[] }
 
-export const skillGroupsTr: SkillGroup[] = [
-  {
-    id: 'flutter',
-    title: 'Flutter ve Dart',
-    items: [
-      'BLoC / Cubit · Clean Architecture',
-      'Duyarlı ve uyarlanabilir arayüz',
-      'Swift / Kotlin platform entegrasyonu',
-    ],
-  },
-  {
-    "id": "native",
-    "title": "Apple · profesyonel ve portfolyo",
-    "items": [
-      "Profesyonel: Swift · UIKit · Objective-C",
-      "Portfolyo: SwiftUI · SwiftData · Swift Concurrency",
-      "iOS · iPadOS · macOS · watchOS · tvOS"
-    ]
-  },
-  {
-    "id": "android",
-    "title": "Android · kişisel portfolyo",
-    "items": [
-      "Kotlin · Jetpack Compose",
-      "Coroutines / Flow · Room",
-      "Hilt · Retrofit"
-    ]
-  },
-  {
-    id: 'web',
-    title: "React · kişisel portfolyo",
-    items: [
-      'React · TypeScript · Vite',
-      'HTML / CSS · CSS Modules',
-      'Duyarlı ve erişilebilir arayüz',
-    ],
-  },
-  {
-    id: 'architecture',
-    title: 'Mimari ve veri',
-    items: [
-      'Modüler özellikler · Bağımlılık enjeksiyonu',
-      'REST API’ler · Çevrimdışı önbellekleme',
-      'Firebase · Supabase',
-    ],
-  },
-  {
-    id: 'quality',
-    title: 'Kalite ve teslimat',
-    items: [
-      'Birim · UI · Widget · Entegrasyon testleri',
-      'GitHub Actions · Fastlane',
-      'App Store ve Google Play iş akışları',
-    ],
-  },
-  {
-    id: 'ai',
-    title: 'Yapay zekâ destekli geliştirme',
-    items: [
-      'Cursor · Codex · Yeniden kullanılabilir AI becerileri',
-      'Sınırlı değişiklikler ve mimari inceleme',
-      'İnsan kod incelemesi ve test doğrulaması',
-    ],
-  },
-]
+const shared = {
+  flutter: ["BLoC", "Cubit", "Riverpod", "Clean Architecture", "Platform Channels"],
+  apple: ["Swift", "UIKit", "Objective-C", "Objective-C++", "SwiftUI", "SwiftData"],
+  cross: ["Qt", "QML", "Flutter", "Java / JNI", "Swift / Kotlin integration"],
+  architecture: ["OOP", "SOLID", "MVVM", "Dependency injection", "Modularization"],
+  data: ["WebRTC", "REST", "GraphQL", "SQLite", "Realm", "Firebase"],
+  additional: ["C++", "C#", "React", "TypeScript", "Kotlin", "Jetpack Compose"],
+}
 
-export const skillGroupsFr: SkillGroup[] = [
-  {
-    id: 'flutter',
-    title: 'Flutter & Dart',
-    items: [
-      'BLoC / Cubit · Clean Architecture',
-      'Interface responsive et adaptative',
-      'Intégration plateforme Swift / Kotlin',
-    ],
-  },
-  {
-    "id": "native",
-    "title": "Apple · professionnel et portfolio",
-    "items": [
-      "Professionnel : Swift · UIKit · Objective-C",
-      "Portfolio : SwiftUI · SwiftData · Swift Concurrency",
-      "iOS · iPadOS · macOS · watchOS · tvOS"
-    ]
-  },
-  {
-    "id": "android",
-    "title": "Android · portfolio personnel",
-    "items": [
-      "Kotlin · Jetpack Compose",
-      "Coroutines / Flow · Room",
-      "Hilt · Retrofit"
-    ]
-  },
-  {
-    id: 'web',
-    title: "React · portfolio personnel",
-    items: [
-      'React · TypeScript · Vite',
-      'HTML / CSS · CSS Modules',
-      'Interface responsive et accessible',
-    ],
-  },
-  {
-    id: 'architecture',
-    title: 'Architecture & données',
-    items: [
-      'Fonctionnalités modulaires · Injection de dépendances',
-      'API REST · Cache hors ligne',
-      'Firebase · Supabase',
-    ],
-  },
-  {
-    id: 'quality',
-    title: 'Qualité & livraison',
-    items: [
-      'Tests unitaires · UI · Widget · Intégration',
-      'GitHub Actions · Fastlane',
-      'Processus App Store & Google Play',
-    ],
-  },
-  {
-    id: 'ai',
-    title: 'Développement assisté par l’IA',
-    items: [
-      'Cursor · Codex · Compétences IA réutilisables',
-      'Changements ciblés et revue d’architecture',
-      'Revue humaine du code et vérification par tests',
-    ],
-  },
-]
+type Copy = { titles: string[]; notes: [string, string, string]; architecture: string[]; quality: string[]; ai: string[] }
 
-export const skillGroupsAr: SkillGroup[] = [
-  {
-    id: 'flutter',
-    title: 'Flutter وDart',
-    items: [
-      'BLoC / Cubit · Clean Architecture',
-      'واجهة متجاوبة ومتكيّفة',
-      'تكامل منصة Swift / Kotlin',
-    ],
+const copy: Record<Locale, Copy> = {
+  en: {
+    titles: ["Flutter & Dart", "Native Apple", "Cross-Platform", "Architecture", "Communication & Data", "Quality & Delivery", "Additional", "AI-Assisted Development"],
+    notes: ["Professional work: Swift, UIKit, Objective-C and Objective-C++. SwiftUI, SwiftData and Swift Concurrency come from portfolio projects.", "Firebase: client integrations in Flutter apps. The TypeScript Cloud Functions backend is a personal project, not commercial backend experience.", "Kotlin and Jetpack Compose are personal portfolio work; my commercial Android experience is native Java (AMVG) plus Kotlin Platform Channels in Flutter. C++ and C# are foundational knowledge, not primary languages. React and TypeScript are personal projects."],
+    architecture: ["OOP", "SOLID", "MVVM", "Dependency injection", "Modularization"],
+    quality: ["Unit tests", "Widget tests", "UI tests", "Integration tests", "Fastlane", "Jenkins", "CI/CD"],
+    ai: ["Cursor", "Codex", "Code review", "Test generation and verification"],
   },
-  {
-    "id": "native",
-    "title": "Apple · خبرة مهنية وملف أعمال",
-    "items": [
-      "مهنياً: Swift · UIKit · Objective-C",
-      "ملف الأعمال: SwiftUI · SwiftData · Swift Concurrency",
-      "iOS · iPadOS · macOS · watchOS · tvOS"
-    ]
+  tr: {
+    titles: ["Flutter ve Dart", "Native Apple", "Çapraz Platform", "Mimari", "İletişim ve Veri", "Kalite ve Teslimat", "Ek Yetkinlikler", "Yapay Zekâ Destekli Geliştirme"],
+    notes: ["Profesyonel iş: Swift, UIKit, Objective-C ve Objective-C++. SwiftUI, SwiftData ve Swift Concurrency portfolyo projelerinden gelir.", "Firebase: Flutter uygulamalarındaki istemci entegrasyonları. TypeScript Cloud Functions arka ucu kişisel bir projedir, ticari arka uç deneyimi değildir.", "Kotlin ve Jetpack Compose kişisel portfolyo çalışmasıdır; ticari Android deneyimim AMVG’de native Java ve Flutter’daki Kotlin Platform Channel’lardır. C++ ve C# temel bilgi düzeyindedir, ana dillerim değildir. React ve TypeScript kişisel projelerdir."],
+    architecture: ["OOP", "SOLID", "MVVM", "Bağımlılık enjeksiyonu", "Modülerleştirme"],
+    quality: ["Birim testleri", "Widget testleri", "UI testleri", "Entegrasyon testleri", "Fastlane", "Jenkins", "CI/CD"],
+    ai: ["Cursor", "Codex", "Kod incelemesi", "Test üretimi ve doğrulama"],
   },
-  {
-    "id": "android",
-    "title": "Android · ملف أعمال شخصي",
-    "items": [
-      "Kotlin · Jetpack Compose",
-      "Coroutines / Flow · Room",
-      "Hilt · Retrofit"
-    ]
+  fr: {
+    titles: ["Flutter et Dart", "Apple natif", "Multiplateforme", "Architecture", "Communication et données", "Qualité et livraison", "Compétences complémentaires", "Développement assisté par l’IA"],
+    notes: ["Travail professionnel : Swift, UIKit, Objective-C et Objective-C++. SwiftUI, SwiftData et Swift Concurrency proviennent de projets de portfolio.", "Firebase : intégrations côté client dans des apps Flutter. Le backend Cloud Functions en TypeScript est un projet personnel, pas une expérience backend commerciale.", "Kotlin et Jetpack Compose relèvent du portfolio personnel ; mon expérience Android commerciale est du Java natif (AMVG) et des Platform Channels Kotlin dans Flutter. C++ et C# sont des connaissances de base, pas mes langages principaux. React et TypeScript sont des projets personnels."],
+    architecture: ["POO", "SOLID", "MVVM", "Injection de dépendances", "Modularisation"],
+    quality: ["Tests unitaires", "Tests de widgets", "Tests d’interface", "Tests d’intégration", "Fastlane", "Jenkins", "CI/CD"],
+    ai: ["Cursor", "Codex", "Revue de code", "Génération et vérification de tests"],
   },
-  {
-    id: 'web',
-    title: "React · ملف أعمال شخصي",
-    items: [
-      'React · TypeScript · Vite',
-      'HTML / CSS · CSS Modules',
-      'واجهة متجاوبة وسهلة الوصول',
-    ],
+  es: {
+    titles: ["Flutter y Dart", "Apple nativo", "Multiplataforma", "Arquitectura", "Comunicación y datos", "Calidad y entrega", "Adicionales", "Desarrollo asistido por IA"],
+    notes: ["Trabajo profesional: Swift, UIKit, Objective-C y Objective-C++. SwiftUI, SwiftData y Swift Concurrency proceden de proyectos de portafolio.", "Firebase: integraciones de cliente en apps Flutter. El backend de Cloud Functions en TypeScript es un proyecto personal, no experiencia comercial de backend.", "Kotlin y Jetpack Compose son trabajo de portafolio personal; mi experiencia comercial en Android es Java nativo (AMVG) y Platform Channels de Kotlin en Flutter. C++ y C# son conocimientos básicos, no mis lenguajes principales. React y TypeScript son proyectos personales."],
+    architecture: ["POO", "SOLID", "MVVM", "Inyección de dependencias", "Modularización"],
+    quality: ["Pruebas unitarias", "Pruebas de widgets", "Pruebas de UI", "Pruebas de integración", "Fastlane", "Jenkins", "CI/CD"],
+    ai: ["Cursor", "Codex", "Revisión de código", "Generación y verificación de pruebas"],
   },
-  {
-    id: 'architecture',
-    title: 'البنية المعمارية والبيانات',
-    items: [
-      'ميزات معيارية · حقن التبعيات',
-      'واجهات REST · تخزين مؤقت دون اتصال',
-      'Firebase · Supabase',
-    ],
+  de: {
+    titles: ["Flutter & Dart", "Natives Apple", "Plattformübergreifend", "Architektur", "Kommunikation & Daten", "Qualität & Delivery", "Zusätzlich", "KI-gestützte Entwicklung"],
+    notes: ["Berufliche Arbeit: Swift, UIKit, Objective-C und Objective-C++. SwiftUI, SwiftData und Swift Concurrency stammen aus Portfolio-Projekten.", "Firebase: Client-Integrationen in Flutter-Apps. Das TypeScript-Cloud-Functions-Backend ist ein persönliches Projekt, keine kommerzielle Backend-Erfahrung.", "Kotlin und Jetpack Compose sind persönliche Portfolio-Arbeit; meine kommerzielle Android-Erfahrung ist natives Java (AMVG) sowie Kotlin-Platform-Channels in Flutter. C++ und C# sind Grundkenntnisse, keine Hauptsprachen. React und TypeScript sind persönliche Projekte."],
+    architecture: ["OOP", "SOLID", "MVVM", "Dependency Injection", "Modularisierung"],
+    quality: ["Unit-Tests", "Widget-Tests", "UI-Tests", "Integrationstests", "Fastlane", "Jenkins", "CI/CD"],
+    ai: ["Cursor", "Codex", "Code-Review", "Testgenerierung und -verifikation"],
   },
-  {
-    id: 'quality',
-    title: 'الجودة والتسليم',
-    items: [
-      'اختبارات وحدة · واجهة · ودجت · تكامل',
-      'GitHub Actions · Fastlane',
-      'سير عمل App Store وGoogle Play',
-    ],
+  it: {
+    titles: ["Flutter e Dart", "Apple nativo", "Multipiattaforma", "Architettura", "Comunicazione e dati", "Qualità e delivery", "Aggiuntive", "Sviluppo assistito da IA"],
+    notes: ["Lavoro professionale: Swift, UIKit, Objective-C e Objective-C++. SwiftUI, SwiftData e Swift Concurrency provengono da progetti di portfolio.", "Firebase: integrazioni lato client in app Flutter. Il backend Cloud Functions in TypeScript è un progetto personale, non esperienza backend commerciale.", "Kotlin e Jetpack Compose sono lavoro di portfolio personale; la mia esperienza Android commerciale è Java nativo (AMVG) e Platform Channels Kotlin in Flutter. C++ e C# sono conoscenze di base, non i miei linguaggi principali. React e TypeScript sono progetti personali."],
+    architecture: ["OOP", "SOLID", "MVVM", "Dependency injection", "Modularizzazione"],
+    quality: ["Test unitari", "Test di widget", "Test UI", "Test di integrazione", "Fastlane", "Jenkins", "CI/CD"],
+    ai: ["Cursor", "Codex", "Code review", "Generazione e verifica dei test"],
   },
-  {
-    id: 'ai',
-    title: 'تطوير بمساعدة الذكاء الاصطناعي',
-    items: [
-      'Cursor · Codex · مهارات ذكاء اصطناعي قابلة لإعادة الاستخدام',
-      'تغييرات محدودة النطاق ومراجعة معمارية',
-      'مراجعة بشرية للرمز والتحقق بالاختبارات',
-    ],
+  ar: {
+    titles: ["Flutter وDart", "Apple الأصلي", "متعدد المنصات", "البنية المعمارية", "الاتصال والبيانات", "الجودة والتسليم", "مهارات إضافية", "التطوير بمساعدة الذكاء الاصطناعي"],
+    notes: ["العمل المهني: Swift وUIKit وObjective-C وObjective-C++. أما SwiftUI وSwiftData وSwift Concurrency فمن مشاريع الملف الشخصي.", "Firebase: تكاملات جهة العميل في تطبيقات Flutter. أما خلفية Cloud Functions بـ TypeScript فمشروع شخصي وليست خبرة خلفية تجارية.", "Kotlin وJetpack Compose عمل شخصي ضمن الملف؛ وخبرتي التجارية في Android هي Java الأصلية (AMVG) وقنوات منصة Kotlin في Flutter. C++ وC# معرفة أساسية وليستا لغتيّ الرئيسيتين. React وTypeScript مشاريع شخصية."],
+    architecture: ["OOP", "SOLID", "MVVM", "حقن التبعيات", "التقسيم إلى وحدات"],
+    quality: ["اختبارات الوحدة", "اختبارات الودجت", "اختبارات الواجهة", "اختبارات التكامل", "Fastlane", "Jenkins", "CI/CD"],
+    ai: ["Cursor", "Codex", "مراجعة الكود", "توليد الاختبارات والتحقق منها"],
   },
-]
+  ja: {
+    titles: ["Flutter / Dart", "ネイティブ Apple", "クロスプラットフォーム", "アーキテクチャ", "通信とデータ", "品質とデリバリー", "その他", "AI 支援開発"],
+    notes: ["実務：Swift、UIKit、Objective-C、Objective-C++。SwiftUI、SwiftData、Swift Concurrency はポートフォリオ作品によるものです。", "Firebase：Flutter アプリでのクライアント連携。TypeScript の Cloud Functions バックエンドは個人プロジェクトであり、商用のバックエンド経験ではありません。", "Kotlin と Jetpack Compose は個人ポートフォリオです。商用の Android 経験は AMVG でのネイティブ Java と、Flutter での Kotlin Platform Channel です。C++ と C# は基礎レベルで、主力言語ではありません。React と TypeScript は個人プロジェクトです。"],
+    architecture: ["OOP", "SOLID", "MVVM", "依存性注入", "モジュール化"],
+    quality: ["ユニットテスト", "ウィジェットテスト", "UI テスト", "統合テスト", "Fastlane", "Jenkins", "CI/CD"],
+    ai: ["Cursor", "Codex", "コードレビュー", "テスト生成と検証"],
+  },
+  zh: {
+    titles: ["Flutter 与 Dart", "原生 Apple", "跨平台", "架构", "通信与数据", "质量与交付", "其他", "AI 辅助开发"],
+    notes: ["职业工作：Swift、UIKit、Objective-C 与 Objective-C++。SwiftUI、SwiftData 和 Swift Concurrency 来自作品集项目。", "Firebase：Flutter 应用中的客户端集成。TypeScript Cloud Functions 后端为个人项目，并非商业后端经验。", "Kotlin 与 Jetpack Compose 属于个人作品集；我的商业 Android 经验是 AMVG 的原生 Java 以及 Flutter 中的 Kotlin Platform Channel。C++ 与 C# 为基础水平，并非主力语言。React 与 TypeScript 为个人项目。"],
+    architecture: ["OOP", "SOLID", "MVVM", "依赖注入", "模块化"],
+    quality: ["单元测试", "Widget 测试", "UI 测试", "集成测试", "Fastlane", "Jenkins", "CI/CD"],
+    ai: ["Cursor", "Codex", "代码评审", "测试生成与验证"],
+  },
+}
 
-export const skillGroupsJa: SkillGroup[] = [
-  {
-    id: 'flutter',
-    title: 'Flutter / Dart',
-    items: [
-      'BLoC / Cubit · Clean Architecture',
-      'レスポンシブ／アダプティブ UI',
-      'Swift / Kotlin プラットフォーム連携',
-    ],
-  },
-  {
-    "id": "native",
-    "title": "Apple・実務とポートフォリオ",
-    "items": [
-      "実務：Swift · UIKit · Objective-C",
-      "ポートフォリオ：SwiftUI · SwiftData · Swift Concurrency",
-      "iOS · iPadOS · macOS · watchOS · tvOS"
-    ]
-  },
-  {
-    "id": "android",
-    "title": "Android・個人ポートフォリオ",
-    "items": [
-      "Kotlin · Jetpack Compose",
-      "Coroutines / Flow · Room",
-      "Hilt · Retrofit"
-    ]
-  },
-  {
-    id: 'web',
-    title: "React・個人ポートフォリオ",
-    items: [
-      'React · TypeScript · Vite',
-      'HTML / CSS · CSS Modules',
-      'レスポンシブでアクセシブルな UI',
-    ],
-  },
-  {
-    id: 'architecture',
-    title: 'アーキテクチャとデータ',
-    items: [
-      'モジュラー機能 · DI',
-      'REST API · オフラインキャッシュ',
-      'Firebase · Supabase',
-    ],
-  },
-  {
-    id: 'quality',
-    title: '品質とデリバリー',
-    items: [
-      'ユニット · UI · Widget · 統合テスト',
-      'GitHub Actions · Fastlane',
-      'App Store / Google Play ワークフロー',
-    ],
-  },
-  {
-    id: 'ai',
-    title: 'AI 支援開発',
-    items: [
-      'Cursor · Codex · 再利用可能な AI スキル',
-      'スコープを絞った変更とアーキテクチャレビュー',
-      '人によるコードレビューとテスト検証',
-    ],
-  },
-]
+const order = ['flutter', 'apple', 'cross', 'architecture', 'data', 'quality', 'additional', 'ai'] as const
 
-export const skillGroupsEs: SkillGroup[] = [
-  {
-    id: 'flutter',
-    title: 'Flutter y Dart',
-    items: [
-      'BLoC / Cubit · Clean Architecture',
-      'Interfaz responsiva y adaptativa',
-      'Integración de plataforma Swift / Kotlin',
-    ],
-  },
-  {
-    "id": "native",
-    "title": "Apple · profesional y portfolio",
-    "items": [
-      "Profesional: Swift · UIKit · Objective-C",
-      "Portfolio: SwiftUI · SwiftData · Swift Concurrency",
-      "iOS · iPadOS · macOS · watchOS · tvOS"
-    ]
-  },
-  {
-    "id": "android",
-    "title": "Android · portfolio personal",
-    "items": [
-      "Kotlin · Jetpack Compose",
-      "Coroutines / Flow · Room",
-      "Hilt · Retrofit"
-    ]
-  },
-  {
-    id: 'web',
-    title: "React · portfolio personal",
-    items: [
-      'React · TypeScript · Vite',
-      'HTML / CSS · CSS Modules',
-      'Interfaz responsiva y accesible',
-    ],
-  },
-  {
-    id: 'architecture',
-    title: 'Arquitectura y datos',
-    items: [
-      'Funciones modulares · Inyección de dependencias',
-      'API REST · Caché sin conexión',
-      'Firebase · Supabase',
-    ],
-  },
-  {
-    id: 'quality',
-    title: 'Calidad y entrega',
-    items: [
-      'Pruebas unitarias · UI · Widget · Integración',
-      'GitHub Actions · Fastlane',
-      'Flujos de App Store y Google Play',
-    ],
-  },
-  {
-    id: 'ai',
-    title: 'Desarrollo asistido por IA',
-    items: [
-      'Cursor · Codex · Habilidades de IA reutilizables',
-      'Cambios acotados y revisión de arquitectura',
-      'Revisión humana del código y verificación con pruebas',
-    ],
-  },
-]
-
-export const skillGroupsDe: SkillGroup[] = [
-  {
-    id: 'flutter',
-    title: 'Flutter & Dart',
-    items: [
-      'BLoC / Cubit · Clean Architecture',
-      'Responsives und adaptives UI',
-      'Swift- / Kotlin-Plattformintegration',
-    ],
-  },
-  {
-    "id": "native",
-    "title": "Apple · Beruf und Portfolio",
-    "items": [
-      "Beruflich: Swift · UIKit · Objective-C",
-      "Portfolio: SwiftUI · SwiftData · Swift Concurrency",
-      "iOS · iPadOS · macOS · watchOS · tvOS"
-    ]
-  },
-  {
-    "id": "android",
-    "title": "Android · persönliches Portfolio",
-    "items": [
-      "Kotlin · Jetpack Compose",
-      "Coroutines / Flow · Room",
-      "Hilt · Retrofit"
-    ]
-  },
-  {
-    id: 'web',
-    title: "React · persönliches Portfolio",
-    items: [
-      'React · TypeScript · Vite',
-      'HTML / CSS · CSS Modules',
-      'Responsives und barrierefreies UI',
-    ],
-  },
-  {
-    id: 'architecture',
-    title: 'Architektur & Daten',
-    items: [
-      'Modulare Features · Dependency Injection',
-      'REST-APIs · Offline-Caching',
-      'Firebase · Supabase',
-    ],
-  },
-  {
-    id: 'quality',
-    title: 'Qualität & Delivery',
-    items: [
-      'Unit- · UI- · Widget- · Integrationstests',
-      'GitHub Actions · Fastlane',
-      'App-Store- und Google-Play-Workflows',
-    ],
-  },
-  {
-    id: 'ai',
-    title: 'KI-gestützte Entwicklung',
-    items: [
-      'Cursor · Codex · Wiederverwendbare KI-Skills',
-      'Begrenzte Änderungen und Architektur-Review',
-      'Menschliche Code-Review und Testverifikation',
-    ],
-  },
-]
-
-export const skillGroupsIt: SkillGroup[] = [
-  {
-    id: 'flutter',
-    title: 'Flutter e Dart',
-    items: [
-      'BLoC / Cubit · Clean Architecture',
-      'UI responsive e adattiva',
-      'Integrazione di piattaforma Swift / Kotlin',
-    ],
-  },
-  {
-    "id": "native",
-    "title": "Apple · lavoro e portfolio",
-    "items": [
-      "Professionale: Swift · UIKit · Objective-C",
-      "Portfolio: SwiftUI · SwiftData · Swift Concurrency",
-      "iOS · iPadOS · macOS · watchOS · tvOS"
-    ]
-  },
-  {
-    "id": "android",
-    "title": "Android · portfolio personale",
-    "items": [
-      "Kotlin · Jetpack Compose",
-      "Coroutines / Flow · Room",
-      "Hilt · Retrofit"
-    ]
-  },
-  {
-    id: 'web',
-    title: "React · portfolio personale",
-    items: [
-      'React · TypeScript · Vite',
-      'HTML / CSS · CSS Modules',
-      'UI responsive e accessibile',
-    ],
-  },
-  {
-    id: 'architecture',
-    title: 'Architettura e dati',
-    items: [
-      'Feature modulari · Dependency injection',
-      'API REST · Caching offline',
-      'Firebase · Supabase',
-    ],
-  },
-  {
-    id: 'quality',
-    title: 'Qualità e delivery',
-    items: [
-      'Test unitari · UI · Widget · Integrazione',
-      'GitHub Actions · Fastlane',
-      'Flussi App Store e Google Play',
-    ],
-  },
-  {
-    id: 'ai',
-    title: 'Sviluppo assistito da IA',
-    items: [
-      'Cursor · Codex · Skill IA riutilizzabili',
-      'Modifiche circoscritte e review dell’architettura',
-      'Code review umana e verifica con test',
-    ],
-  },
-]
-
-export const skillGroupsZh: SkillGroup[] = [
-  {
-    id: 'flutter',
-    title: 'Flutter 与 Dart',
-    items: [
-      'BLoC / Cubit · Clean Architecture',
-      '响应式与自适应界面',
-      'Swift / Kotlin 平台集成',
-    ],
-  },
-  {
-    "id": "native",
-    "title": "Apple · 专业经验与作品集",
-    "items": [
-      "专业经验：Swift · UIKit · Objective-C",
-      "作品集：SwiftUI · SwiftData · Swift Concurrency",
-      "iOS · iPadOS · macOS · watchOS · tvOS"
-    ]
-  },
-  {
-    "id": "android",
-    "title": "Android · 个人作品集",
-    "items": [
-      "Kotlin · Jetpack Compose",
-      "Coroutines / Flow · Room",
-      "Hilt · Retrofit"
-    ]
-  },
-  {
-    id: 'web',
-    title: "React · 个人作品集",
-    items: [
-      'React · TypeScript · Vite',
-      'HTML / CSS · CSS Modules',
-      '响应式与无障碍界面',
-    ],
-  },
-  {
-    id: 'architecture',
-    title: '架构与数据',
-    items: [
-      '模块化功能 · 依赖注入',
-      'REST API · 离线缓存',
-      'Firebase · Supabase',
-    ],
-  },
-  {
-    id: 'quality',
-    title: '质量与交付',
-    items: [
-      '单元 · UI · Widget · 集成测试',
-      'GitHub Actions · Fastlane',
-      'App Store 与 Google Play 工作流',
-    ],
-  },
-  {
-    id: 'ai',
-    title: 'AI 辅助开发',
-    items: [
-      'Cursor · Codex · 可复用 AI 技能',
-      '范围明确的变更与架构评审',
-      '人工代码审查与测试验证',
-    ],
-  },
-]
-
-/** @deprecated Prefer locale-aware copies via `useLocale().t.skillGroups`. */
-export const skillGroups = skillGroupsEn
+export function buildSkillGroups(locale: Locale): SkillGroup[] {
+  const { titles, notes, architecture, quality, ai } = copy[locale]
+  const items: Record<(typeof order)[number], string[]> = {
+    flutter: shared.flutter,
+    apple: shared.apple,
+    cross: shared.cross,
+    architecture,
+    data: shared.data,
+    quality,
+    additional: shared.additional,
+    ai,
+  }
+  const notesById: Partial<Record<(typeof order)[number], string>> = {
+    apple: notes[0],
+    data: notes[1],
+    additional: notes[2],
+  }
+  return order.map((id, index) => ({
+    id,
+    title: titles[index],
+    note: notesById[id] ?? '',
+    items: items[id],
+  }))
+}

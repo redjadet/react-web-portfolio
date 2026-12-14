@@ -1,5 +1,5 @@
 import { createElement } from 'react'
-import { describe, expect, it } from 'vitest'
+import { describe, expect, it, vi } from 'vitest'
 import { screen, waitFor } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import App from './App'
@@ -26,6 +26,24 @@ describe('App integration', () => {
         expect(link).toHaveTextContent(hero.cvMeta)
       }
     }
+  })
+
+  it('copies the email address with an accessible status message', async () => {
+    const user = userEvent.setup()
+    const writeText = vi.fn().mockResolvedValue(undefined)
+    renderWithProviders(createElement(App))
+    Object.defineProperty(navigator, 'clipboard', { configurable: true, value: { writeText } })
+    const { contact } = getMessages('en')
+    await user.click(screen.getByRole('button', { name: contact.copyEmail }))
+    expect(writeText).toHaveBeenCalledWith('ilkersevim2007@gmail.com')
+    expect(await screen.findByRole('status')).toHaveTextContent(contact.copied)
+  })
+
+  it('keeps LinkedIn and GitHub in the hero and contact sections', async () => {
+    renderWithProviders(createElement(App))
+    await screen.findByRole('heading', { level: 1 })
+    expect(screen.getAllByRole('link', { name: /^LinkedIn/ }).length).toBeGreaterThanOrEqual(2)
+    expect(screen.getAllByRole('link', { name: /^GitHub/ }).length).toBeGreaterThanOrEqual(2)
   })
 
   it('shows professional experience directly after the hero', async () => {

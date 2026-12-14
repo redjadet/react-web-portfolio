@@ -51,7 +51,8 @@ describe('i18n message key parity', () => {
       expect(messages.experience.entries.length).toBeGreaterThan(0)
       expect(messages.profile.role.length).toBeGreaterThan(0)
       expect(messages.projects.length).toBeGreaterThan(0)
-      expect(messages.skillGroups.length).toBeGreaterThan(0)
+      expect(messages.skills.groups.length).toBe(8)
+      expect(messages.packages.items.length).toBe(8)
     }
   })
 })

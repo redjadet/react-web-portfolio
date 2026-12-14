@@ -49,6 +49,8 @@ export function Contact() {
             >
               {t.contact.copyEmail}
             </button>
+          </div>
+          <div className={styles.social}>
             <ExternalLink href={profile.links.linkedin} label="LinkedIn">
               LinkedIn
             </ExternalLink>

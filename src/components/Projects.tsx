@@ -118,23 +118,6 @@ export function Projects() {
             </li>
           ))}
         </ul>
-        <h3 className={styles.moreTitle}>{t.packages.title}</h3>
-        <ul className={styles.more}>
-          {t.openSourceProjects.map((project) => (
-            <li key={project.id}>
-              <h4>{project.title}</h4>
-              <p>{project.blurb}</p>
-              <ExternalLink
-                href={project.href}
-                className="text-link"
-                label={t.a11y.packageLink(project.title, t.work.github)}
-              >
-                {t.work.github}
-                <Arrow />
-              </ExternalLink>
-            </li>
-          ))}
-        </ul>
       </div>
     </section>
   )
