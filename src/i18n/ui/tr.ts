@@ -114,7 +114,7 @@ export const tr: UiStrings = {
     copyEmail: "E-posta adresini kopyala",
     copied: "E-posta adresi kopyalandı",
     cvHeading: "CV’mi indir",
-    invitation: "İşe alım görüşmeleri için ürün, ekip ve rol hakkında bilgi verin.",
+    invitation: "Birlikte çalışalım. İşe alım görüşmeleri için ürün, ekip ve rol hakkında bilgi verin.",
   },
   footer: {
     websiteSource: "Site kaynağı",

@@ -95,7 +95,7 @@ export const detailsTr: Details = {
     implementation:
       'Room önbelleğe alınmış akışı ve yer imlerini saklar, önbellekli repository ağ sonuçlarını bir işlem içinde birleştirir; bağımlılıkları Hilt, ağı Retrofit sağlar ve arayüzü Compose çizer. Bu kişisel bir portfolyo projesidir; ticari Android deneyimim AMVG’de native Java ve Flutter uygulamalarındaki Kotlin Platform Channel’lardır.',
     regression:
-      'Repository testleri yarışı, enstrümanlı testler çevrimdışı akışı ve deep link’leri, Room testleri kalıcı CRUD’u kapsar.',
+      'Repository testleri eşzamanlılık sorununu, enstrümanlı testler çevrimdışı akışı ve deep link’leri, Room testleri kalıcı CRUD’u kapsar.',
     verification:
       'Tarihli birim ve emülatör çalışmaları (2026-10-20) aşağıda bağlıdır.',
   },
