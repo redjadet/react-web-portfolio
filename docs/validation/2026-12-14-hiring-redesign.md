@@ -8,7 +8,8 @@ Branch `cursor/portfolio-hiring-redesign` on `origin/main` 1de3d35. Checked loca
 | --- | --- | --- |
 | Mobile header height | 166 px | 65 px |
 | Flutter CV link, distance from page top | 9,245 px | 487 px |
-| Page height | 9,643 px | 13,014 px (adds the experience section, packages and technical details) |
+| Page height | 9,643 px | 11,284 px (adds the experience section, packages and technical details) |
+| Experience section height | n/a | 2,180 px collapsed (3,909 px before the collapse review fix); Projects starts at 3,053 px (4,782 px before) |
 
 ## Lighthouse (local preview, no CDN, three runs each)
 
@@ -31,6 +32,6 @@ Local numbers exclude CDN, compression and Google Fonts latency on the live host
 
 ## Known limits
 
-- Technical write-ups are translated for EN and TR only; other locales show the English text with a localized note.
+- Technical write-ups are translated for EN and TR only; other locales show the English text with a localized note. Only the English paragraphs carry `lang="en" dir="ltr"`; headings and the note keep the page language and direction (checked in AR, DE, JA, ZH).
 - The live Flutter demo has no deep link to the social feed; the card shows the in-demo path.
 - The Flutter test job cited as run evidence (2026-10-09) predates newer commits; later CI runs skipped the test step on docs-only changes and are not cited.
