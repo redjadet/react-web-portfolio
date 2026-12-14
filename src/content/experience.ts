@@ -18,6 +18,8 @@ export type ExperienceBase = {
   end: string
   place: 'remote' | 'istanbul' | null
   compact: boolean
+  /** Which text is the single collapsed contribution. */
+  leadFrom: 'summary' | number
   /** Highlighted entry (Qt/QML and Java/JNI work). */
   featured?: boolean
   tech: string[]
@@ -28,6 +30,8 @@ export type ExperienceCopy = {
   role: string
   summary: string
   highlights: string[]
+  /** Overrides the collapsed one-line contribution. */
+  lead?: string
 }
 
 export const experienceBase: ExperienceBase[] = [
@@ -38,6 +42,7 @@ export const experienceBase: ExperienceBase[] = [
     end: '2026-05',
     place: 'remote',
     compact: false,
+    leadFrom: 0,
     tech: ['Flutter', 'Dart', 'BLoC / Cubit', 'Clean Architecture', 'Swift / Kotlin Platform Channels', 'Dio', 'Firebase', 'GitHub Actions'],
     links: [],
   },
@@ -48,6 +53,7 @@ export const experienceBase: ExperienceBase[] = [
     end: '2024-01',
     place: 'remote',
     compact: false,
+    leadFrom: 0,
     tech: ['iOS', 'WebRTC', 'End-to-end encryption', 'Offline sync', 'CI/CD'],
     links: [
       { label: 'RealTyme · App Store', href: 'https://apps.apple.com/app/id1534277077' },
@@ -61,6 +67,7 @@ export const experienceBase: ExperienceBase[] = [
     end: '2022-04',
     place: 'remote',
     compact: false,
+    leadFrom: 'summary',
     tech: ['Swift', 'Flutter', 'CocoaPods', 'Fastlane', 'Azure DevOps', 'GitHub Actions'],
     links: [
       { label: 'MultiPay · App Store', href: 'https://apps.apple.com/app/id680381668' },
@@ -74,19 +81,9 @@ export const experienceBase: ExperienceBase[] = [
     end: '2020-02',
     place: null,
     compact: false,
+    leadFrom: 'summary',
     tech: ['Swift 5', 'Objective-C', 'Realm', 'CocoaPods', 'Scrum'],
     links: [{ label: 'Mailim · App Store', href: 'https://apps.apple.com/app/id1488133835' }],
-  },
-  {
-    id: 'triodor',
-    company: 'Triodor Software',
-    start: '2012-08',
-    end: '2015-09',
-    place: null,
-    compact: false,
-    featured: true,
-    tech: ['Qt', 'QML', 'Objective-C++', 'Java / JNI', 'Objective-C', 'Shell scripts'],
-    links: [],
   },
   {
     id: 'intertech',
@@ -95,8 +92,21 @@ export const experienceBase: ExperienceBase[] = [
     end: '2018-12',
     place: 'istanbul',
     compact: true,
+    leadFrom: 'summary',
     tech: [],
     links: [{ label: 'fastPay · App Store', href: 'https://apps.apple.com/app/id489509999' }],
+  },
+  {
+    id: 'triodor',
+    company: 'Triodor Software',
+    start: '2012-08',
+    end: '2015-09',
+    place: null,
+    compact: false,
+    leadFrom: 'summary',
+    featured: true,
+    tech: ['Qt', 'QML', 'Objective-C++', 'Java / JNI', 'Objective-C', 'Shell scripts'],
+    links: [],
   },
   {
     id: 'amvg',
@@ -105,6 +115,7 @@ export const experienceBase: ExperienceBase[] = [
     end: '2012-07',
     place: null,
     compact: true,
+    leadFrom: 'summary',
     tech: ['Objective-C', 'Java (Android)'],
     links: [],
   },
@@ -115,6 +126,7 @@ export const experienceBase: ExperienceBase[] = [
     end: '2011-04',
     place: null,
     compact: true,
+    leadFrom: 'summary',
     tech: [],
     links: [],
   },
@@ -169,9 +181,8 @@ const en: Copy = {
     role: 'Senior iOS Developer',
     summary:
       'Cross-platform and native mobile work, including Qt/QML apps and more than ten native iOS apps.',
+    lead: "Built Qt/QML cross-platform apps (ConnectTier, UptimeKing, Roadbook) with Objective-C++ integrations on iOS and Java / JNI integrations on Android.",
     highlights: [
-      'Built Qt/QML cross-platform apps including ConnectTier, UptimeKing and Roadbook.',
-      'Integrated Objective-C++ on iOS and Java / JNI on Android for push notifications, camera, gallery and media playback.',
       'Built 10+ native iOS apps for Lely Industries, including System, Cow, SystemToday and FarmVisit.',
       'Automated builds and localization with shell scripts; shipped Speeleiland with separate iPhone and iPad interfaces from one codebase.',
     ],
@@ -242,9 +253,8 @@ const tr: Copy = {
     role: 'Kıdemli iOS Geliştirici',
     summary:
       'Qt/QML uygulamaları ve ondan fazla native iOS uygulaması dahil çapraz platform ve native mobil geliştirme.',
+    lead: "ConnectTier, UptimeKing ve Roadbook dahil Qt/QML ile çapraz platform uygulamalar geliştirdim; iOS’ta Objective-C++, Android’de Java / JNI entegrasyonları yaptım.",
     highlights: [
-      'ConnectTier, UptimeKing ve Roadbook dahil Qt/QML ile çapraz platform uygulamalar geliştirdim.',
-      'Push bildirimleri, kamera, galeri ve medya oynatma için iOS’ta Objective-C++, Android’de Java / JNI entegrasyonları yaptım.',
       'Lely Industries için System, Cow, SystemToday ve FarmVisit dahil 10’dan fazla native iOS uygulaması geliştirdim.',
       'Derleme ve yerelleştirmeyi shell betikleriyle otomatikleştirdim; Speeleiland’ı tek kod tabanından ayrı iPhone ve iPad arayüzleriyle yayımladım.',
     ],
@@ -315,9 +325,8 @@ const fr: Copy = {
     role: 'Développeur iOS senior',
     summary:
       'Développement mobile multiplateforme et natif, dont des apps Qt/QML et plus de dix apps iOS natives.',
+    lead: "Apps multiplateformes Qt/QML (ConnectTier, UptimeKing, Roadbook) avec intégrations Objective-C++ sur iOS et Java / JNI sur Android.",
     highlights: [
-      'Apps multiplateformes Qt/QML, dont ConnectTier, UptimeKing et Roadbook.',
-      'Intégrations Objective-C++ sur iOS et Java / JNI sur Android : notifications push, caméra, galerie et lecture multimédia.',
       'Plus de 10 apps iOS natives pour Lely Industries, dont System, Cow, SystemToday et FarmVisit.',
       'Builds et localisation automatisés par scripts shell ; Speeleiland livré avec des interfaces iPhone et iPad distinctes depuis une seule base de code.',
     ],
@@ -388,9 +397,8 @@ const es: Copy = {
     role: 'Desarrollador iOS sénior',
     summary:
       'Desarrollo móvil multiplataforma y nativo, incluidas apps Qt/QML y más de diez apps iOS nativas.',
+    lead: "Apps multiplataforma Qt/QML (ConnectTier, UptimeKing, Roadbook) con integraciones Objective-C++ en iOS y Java / JNI en Android.",
     highlights: [
-      'Apps multiplataforma Qt/QML, como ConnectTier, UptimeKing y Roadbook.',
-      'Integraciones Objective-C++ en iOS y Java / JNI en Android para notificaciones push, cámara, galería y reproducción multimedia.',
       'Más de 10 apps iOS nativas para Lely Industries, entre ellas System, Cow, SystemToday y FarmVisit.',
       'Compilaciones y localización automatizadas con scripts shell; Speeleiland con interfaces separadas de iPhone y iPad desde una sola base de código.',
     ],
@@ -461,9 +469,8 @@ const de: Copy = {
     role: 'Senior iOS-Entwickler',
     summary:
       'Plattformübergreifende und native mobile Entwicklung, darunter Qt/QML-Apps und über zehn native iOS-Apps.',
+    lead: "Qt/QML-Cross-Platform-Apps (ConnectTier, UptimeKing, Roadbook) mit Objective-C++-Integration auf iOS und Java / JNI auf Android.",
     highlights: [
-      'Qt/QML-Cross-Platform-Apps, darunter ConnectTier, UptimeKing und Roadbook.',
-      'Objective-C++-Integration auf iOS und Java / JNI auf Android für Push-Benachrichtigungen, Kamera, Galerie und Medienwiedergabe.',
       'Über 10 native iOS-Apps für Lely Industries, darunter System, Cow, SystemToday und FarmVisit.',
       'Builds und Lokalisierung per Shell-Skripten automatisiert; Speeleiland mit getrennten iPhone- und iPad-Oberflächen aus einer Codebasis.',
     ],
@@ -534,9 +541,8 @@ const it: Copy = {
     role: 'Sviluppatore iOS senior',
     summary:
       'Sviluppo mobile multipiattaforma e nativo, incluse app Qt/QML e oltre dieci app iOS native.',
+    lead: "App multipiattaforma Qt/QML (ConnectTier, UptimeKing, Roadbook) con integrazioni Objective-C++ su iOS e Java / JNI su Android.",
     highlights: [
-      'App multipiattaforma Qt/QML, tra cui ConnectTier, UptimeKing e Roadbook.',
-      'Integrazioni Objective-C++ su iOS e Java / JNI su Android per notifiche push, fotocamera, galleria e riproduzione multimediale.',
       'Oltre 10 app iOS native per Lely Industries, tra cui System, Cow, SystemToday e FarmVisit.',
       'Build e localizzazione automatizzate con script shell; Speeleiland con interfacce iPhone e iPad distinte da un’unica base di codice.',
     ],
@@ -607,9 +613,8 @@ const ar: Copy = {
     role: 'مطوّر iOS أول',
     summary:
       'تطوير جوال متعدد المنصات وأصلي، يشمل تطبيقات Qt/QML وأكثر من عشرة تطبيقات iOS أصلية.',
+    lead: "تطبيقات Qt/QML متعددة المنصات (ConnectTier وUptimeKing وRoadbook) مع تكامل Objective-C++ على iOS وJava / JNI على Android.",
     highlights: [
-      'تطبيقات Qt/QML متعددة المنصات مثل ConnectTier وUptimeKing وRoadbook.',
-      'تكامل Objective-C++ على iOS وJava / JNI على Android للإشعارات والكاميرا والمعرض وتشغيل الوسائط.',
       'أكثر من 10 تطبيقات iOS أصلية لشركة Lely Industries منها System وCow وSystemToday وFarmVisit.',
       'أتمتة البناء والتعريب بسكربتات shell؛ وتسليم Speeleiland بواجهتين منفصلتين لـ iPhone وiPad من قاعدة شيفرة واحدة.',
     ],
@@ -680,9 +685,8 @@ const ja: Copy = {
     role: 'シニア iOS 開発者',
     summary:
       'Qt/QML アプリと 10 以上のネイティブ iOS アプリを含む、クロスプラットフォームとネイティブのモバイル開発。',
+    lead: "Qt/QML のクロスプラットフォームアプリ（ConnectTier、UptimeKing、Roadbook）を開発し、iOS では Objective-C++、Android では Java / JNI を統合。",
     highlights: [
-      'ConnectTier、UptimeKing、Roadbook などの Qt/QML クロスプラットフォームアプリ。',
-      'プッシュ通知、カメラ、ギャラリー、メディア再生のため、iOS では Objective-C++、Android では Java / JNI を統合。',
       'Lely Industries 向けに System、Cow、SystemToday、FarmVisit など 10 以上のネイティブ iOS アプリを開発。',
       'シェルスクリプトでビルドとローカライズを自動化。1 つのコードベースから iPhone / iPad 別 UI の Speeleiland を提供。',
     ],
@@ -751,9 +755,8 @@ const zh: Copy = {
   triodor: {
     role: '高级 iOS 开发工程师',
     summary: '跨平台与原生移动开发，包括 Qt/QML 应用和十余款原生 iOS 应用。',
+    lead: "使用 Qt/QML 构建跨平台应用（ConnectTier、UptimeKing、Roadbook），并在 iOS 上集成 Objective-C++、在 Android 上集成 Java / JNI。",
     highlights: [
-      '使用 Qt/QML 构建跨平台应用，包括 ConnectTier、UptimeKing 和 Roadbook。',
-      '在 iOS 上集成 Objective-C++，在 Android 上集成 Java / JNI，实现推送通知、相机、相册与媒体播放。',
       '为 Lely Industries 构建 10 余款原生 iOS 应用，包括 System、Cow、SystemToday 与 FarmVisit。',
       '用 Shell 脚本自动化构建与本地化；基于单一代码库交付 iPhone / iPad 独立界面的 Speeleiland。',
     ],
@@ -778,8 +781,16 @@ const zh: Copy = {
 
 export const experienceCopy: Record<Locale, Copy> = { en, tr, fr, es, de, it, ar, ja, zh }
 
-export type ExperienceEntry = ExperienceBase &
-  ExperienceCopy & { period: string; placeLabel: string | null }
+export type ExperienceEntry = Omit<ExperienceBase, 'leadFrom'> & {
+  role: string
+  period: string
+  placeLabel: string | null
+  /** The single contribution shown in the collapsed view. */
+  lead: string
+  /** Context paragraph and extra bullets shown behind "Show details". */
+  context: string | null
+  more: string[]
+}
 
 function formatMonth(value: string, locale: Locale): string {
   const [year, month] = value.split('-').map(Number)
@@ -795,10 +806,21 @@ export function buildExperience(
   locale: Locale,
   labels: { remote: string; istanbul: string },
 ): ExperienceEntry[] {
-  return experienceBase.map((base) => ({
-    ...base,
-    ...experienceCopy[locale][base.id],
-    period: `${formatMonth(base.start, locale)} – ${formatMonth(base.end, locale)}`,
-    placeLabel: base.place ? labels[base.place] : null,
-  }))
+  return [...experienceBase]
+    .sort((a, b) => b.start.localeCompare(a.start))
+    .map(({ leadFrom, ...base }) => {
+      const copy = experienceCopy[locale][base.id]
+      const lead =
+        copy.lead ??
+        (leadFrom === 'summary' ? copy.summary : copy.highlights[leadFrom])
+      return {
+        ...base,
+        role: copy.role,
+        lead,
+        context: copy.summary === lead ? null : copy.summary,
+        more: copy.highlights.filter((item) => item !== lead),
+        period: `${formatMonth(base.start, locale)} – ${formatMonth(base.end, locale)}`,
+        placeLabel: base.place ? labels[base.place] : null,
+      }
+    })
 }

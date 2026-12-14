@@ -48,6 +48,7 @@ export const es: UiStrings = {
     title: "Experiencia profesional",
     lead: "Ingeniería móvil en banca, pagos, telecomunicaciones y comunicaciones seguras, en orden cronológico inverso.",
     tech: "Tecnologías",
+    showDetails: "Mostrar detalles",
     products: "Productos y enlaces",
     remote: "Remoto",
     istanbul: "Estambul",

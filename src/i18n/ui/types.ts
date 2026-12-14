@@ -61,6 +61,7 @@ export type UiStrings = {
     title: string
     lead: string
     tech: string
+    showDetails: string
     products: string
     remote: string
     istanbul: string

@@ -70,11 +70,44 @@ describe('Projects', () => {
     expect(dialog).not.toHaveAttribute('open')
   })
 
-  it('shows English technical details with a note in untranslated locales', () => {
-    localStorage.setItem(LOCALE_STORAGE_KEY, 'de')
+  it.each(['de', 'ar', 'ja', 'zh'] as const)(
+    'keeps %s headings localized and marks only the English body as LTR English',
+    (locale) => {
+      localStorage.setItem(LOCALE_STORAGE_KEY, locale)
+      renderWithProviders(createElement(Projects))
+      const { work } = getMessages(locale)
+      const note = screen.getAllByText(work.detailsNote)[0]
+      const ownAttributes = (node: Element) => {
+        const found: Element[] = []
+        for (let el: Element | null = node; el && el.tagName !== 'DETAILS'; el = el.parentElement) {
+          if (el.hasAttribute('lang') || el.hasAttribute('dir')) found.push(el)
+        }
+        return found
+      }
+      expect(ownAttributes(note)).toEqual([])
+
+      const headings = screen.getAllByRole('heading', { level: 4, hidden: true })
+      expect(headings.length).toBe(20)
+      for (const heading of headings) {
+        expect(ownAttributes(heading)).toEqual([])
+        const body = heading.nextElementSibling as HTMLElement
+        expect(body.tagName).toBe('P')
+        expect(body).toHaveAttribute('lang', 'en')
+        expect(body).toHaveAttribute('dir', 'ltr')
+      }
+      expect(headings.map((heading) => heading.textContent).slice(0, 5)).toEqual([
+        work.problem,
+        work.decision,
+        work.implementation,
+        work.regression,
+        work.verification,
+      ])
+    },
+  )
+
+  it.each(['en', 'tr'] as const)('does not tag %s translated details as foreign', (locale) => {
+    localStorage.setItem(LOCALE_STORAGE_KEY, locale)
     renderWithProviders(createElement(Projects))
-    const { work } = getMessages('de')
-    expect(screen.getAllByText(work.detailsNote).length).toBeGreaterThan(0)
-    expect(document.querySelector('details [lang="en"]')).not.toBeNull()
+    expect(document.querySelector('details [lang], details [dir]')).toBeNull()
   })
 })

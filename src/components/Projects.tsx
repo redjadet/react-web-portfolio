@@ -24,14 +24,17 @@ function TechnicalDetails({ project }: { project: Project }) {
         {untranslated && work.detailsNote ? (
           <p className={styles.note}>{work.detailsNote}</p>
         ) : null}
-        <div lang={untranslated ? project.detailsLang : undefined}>
-          {sections.map(([heading, body]) => (
-            <section key={heading} className={styles.detail}>
-              <h4>{heading}</h4>
-              <p>{body}</p>
-            </section>
-          ))}
-        </div>
+        {sections.map(([heading, body]) => (
+          <section key={heading} className={styles.detail}>
+            <h4>{heading}</h4>
+            <p
+              lang={untranslated ? project.detailsLang : undefined}
+              dir={untranslated ? 'ltr' : undefined}
+            >
+              {body}
+            </p>
+          </section>
+        ))}
         <ul className={styles.links}>
           {project.links.map((link) => (
             <li key={link.href}>

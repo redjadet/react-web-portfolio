@@ -61,6 +61,52 @@
 .highlights li + li {
   margin-top: 0.3rem;
 }
+.details {
+  margin-top: var(--space-2);
+}
+.toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  color: var(--accent);
+  font-weight: 700;
+  font-size: var(--text-md);
+  cursor: pointer;
+  list-style: none;
+}
+.toggle::-webkit-details-marker {
+  display: none;
+}
+.toggle::before {
+  content: '';
+  width: 0.5rem;
+  height: 0.5rem;
+  border-inline-end: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(-45deg);
+}
+.details[open] > .toggle::before {
+  transform: rotate(45deg);
+}
+[dir='rtl'] .toggle::before {
+  transform: rotate(135deg);
+}
+[dir='rtl'] .details[open] > .toggle::before {
+  transform: rotate(45deg);
+}
+.toggle:hover {
+  text-decoration: underline;
+}
+.detailsBody {
+  padding-top: var(--space-2);
+}
+.context {
+  margin: 0 0 var(--space-3);
+  max-width: 46rem;
+  color: var(--muted);
+  font-size: var(--text-md);
+}
 .tech,
 .links {
   display: flex;

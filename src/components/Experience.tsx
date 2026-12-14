@@ -20,9 +20,18 @@ function Meta({ entry }: { entry: ExperienceEntry }) {
   )
 }
 
+function hasDetails(entry: ExperienceEntry): boolean {
+  return (
+    entry.context !== null ||
+    entry.more.length > 0 ||
+    entry.tech.length > 0 ||
+    entry.links.length > 0
+  )
+}
+
 export function Experience() {
   const { t } = useLocale()
-  const { entries, title, lead, tech, products } = t.experience
+  const { entries, title, lead, tech, products, showDetails } = t.experience
 
   return (
     <section id="experience" className="section" aria-labelledby="experience-title">
@@ -46,32 +55,48 @@ export function Experience() {
                   {entry.role}
                 </h3>
                 <Meta entry={entry} />
-                <p className={styles.summary}>{entry.summary}</p>
-                {entry.highlights.length > 0 ? (
-                  <ul className={styles.highlights}>
-                    {entry.highlights.map((item) => (
-                      <li key={item}>{item}</li>
-                    ))}
-                  </ul>
-                ) : null}
-                {entry.tech.length > 0 ? (
-                  <ul className={styles.tech} aria-label={tech}>
-                    {entry.tech.map((item) => (
-                      <li key={item}>{item}</li>
-                    ))}
-                  </ul>
-                ) : null}
-                {entry.links.length > 0 ? (
-                  <ul className={styles.links} aria-label={products}>
-                    {entry.links.map((link) => (
-                      <li key={link.href}>
-                        <ExternalLink href={link.href} className="text-link">
-                          {link.label}
-                          <Arrow />
-                        </ExternalLink>
-                      </li>
-                    ))}
-                  </ul>
+                <p className={styles.summary}>{entry.lead}</p>
+                {hasDetails(entry) ? (
+                  <details className={styles.details}>
+                    <summary className={styles.toggle}>
+                      {showDetails}
+                      <span className="visually-hidden">
+                        {' '}
+                        — {entry.role}, {entry.company}
+                      </span>
+                    </summary>
+                    <div className={styles.detailsBody}>
+                      {entry.context ? (
+                        <p className={styles.context}>{entry.context}</p>
+                      ) : null}
+                      {entry.more.length > 0 ? (
+                        <ul className={styles.highlights}>
+                          {entry.more.map((item) => (
+                            <li key={item}>{item}</li>
+                          ))}
+                        </ul>
+                      ) : null}
+                      {entry.tech.length > 0 ? (
+                        <ul className={styles.tech} aria-label={tech}>
+                          {entry.tech.map((item) => (
+                            <li key={item}>{item}</li>
+                          ))}
+                        </ul>
+                      ) : null}
+                      {entry.links.length > 0 ? (
+                        <ul className={styles.links} aria-label={products}>
+                          {entry.links.map((link) => (
+                            <li key={link.href}>
+                              <ExternalLink href={link.href} className="text-link">
+                                {link.label}
+                                <Arrow />
+                              </ExternalLink>
+                            </li>
+                          ))}
+                        </ul>
+                      ) : null}
+                    </div>
+                  </details>
                 ) : null}
               </article>
             </li>

@@ -48,6 +48,7 @@ export const ja: UiStrings = {
     title: "職務経歴",
     lead: "金融、決済、通信、セキュアコミュニケーション分野のモバイル開発。新しい順に掲載しています。",
     tech: "技術",
+    showDetails: "詳細を表示",
     products: "プロダクトとリンク",
     remote: "リモート",
     istanbul: "イスタンブール",

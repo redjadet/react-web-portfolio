@@ -48,6 +48,7 @@ export const tr: UiStrings = {
     title: "Profesyonel deneyim",
     lead: "Bankacılık, ödeme, telekomünikasyon ve güvenli iletişim alanlarında mobil mühendislik; en yeniden en eskiye.",
     tech: "Teknolojiler",
+    showDetails: "Ayrıntıları göster",
     products: "Ürünler ve bağlantılar",
     remote: "Uzaktan",
     istanbul: "İstanbul",

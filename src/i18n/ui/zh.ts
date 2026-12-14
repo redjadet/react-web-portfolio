@@ -48,6 +48,7 @@ export const zh: UiStrings = {
     title: "职业经历",
     lead: "涵盖银行、支付、电信与安全通信领域的移动工程经验，按时间倒序排列。",
     tech: "技术",
+    showDetails: "显示详情",
     products: "产品与链接",
     remote: "远程",
     istanbul: "伊斯坦布尔",

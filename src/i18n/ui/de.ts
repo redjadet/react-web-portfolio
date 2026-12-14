@@ -48,6 +48,7 @@ export const de: UiStrings = {
     title: "Berufserfahrung",
     lead: "Mobile Entwicklung in Banking, Zahlungsverkehr, Telekommunikation und sicherer Kommunikation, in umgekehrter chronologischer Reihenfolge.",
     tech: "Technologien",
+    showDetails: "Details anzeigen",
     products: "Produkte & Links",
     remote: "Remote",
     istanbul: "Istanbul",
