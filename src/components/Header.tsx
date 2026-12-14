@@ -44,6 +44,7 @@ export function Header() {
   }, [])
 
   const links: { href: `#${SectionId}`; label: string; id: SectionId }[] = [
+    { href: '#experience', label: t.nav.experience, id: 'experience' },
     { href: '#work', label: t.nav.work, id: 'work' },
     { href: '#skills', label: t.nav.skills, id: 'skills' },
     { href: '#about', label: t.nav.about, id: 'about' },

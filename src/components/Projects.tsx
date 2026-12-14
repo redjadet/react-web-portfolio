@@ -72,7 +72,7 @@ export function Projects() {
             </li>
           ))}
         </ol>
-        <h3 className={styles.moreTitle}>{t.work.moreTitle}</h3>
+        <h3 className={styles.moreTitle}>{t.packages.title}</h3>
         <ul className={styles.more}>
           {t.openSourceProjects.map((project) => (
             <li key={project.id}>
@@ -81,9 +81,9 @@ export function Projects() {
               <ExternalLink
                 href={project.href}
                 className="text-link"
-                label={t.a11y.openSourceLink(project.title)}
+                label={t.a11y.packageLink(project.title, t.work.github)}
               >
-                {t.work.viewSource}
+                {t.work.github}
                 <Arrow />
               </ExternalLink>
             </li>

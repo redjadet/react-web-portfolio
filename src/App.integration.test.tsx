@@ -8,16 +8,34 @@ import { LOCALE_STORAGE_KEY } from './i18n/locale'
 import { THEME_STORAGE_KEY } from './theme/theme'
 import { renderWithProviders } from './test/render'
 
+const roleText = (role: string) => (_: string, node: Element | null) =>
+  node?.tagName === 'P' && node.textContent === role
+
 describe('App integration', () => {
-  it('exposes the visible email label and two named CV downloads', async () => {
+  it('exposes the visible email label and CV downloads in hero and contact', async () => {
     renderWithProviders(createElement(App))
-    const { contact } = getMessages('en')
+    const { contact, hero } = getMessages('en')
     expect(await screen.findByRole('link', { name: contact.emailMe, exact: true }))
       .toHaveAttribute('href', 'mailto:ilkersevim2007@gmail.com')
-    for (const [label, filename] of [[contact.flutterCv, 'flutter'], [contact.iosCv, 'ios']]) {
-      const link = screen.getByRole('link', { name: label })
-      expect(link).toHaveAttribute('href', `/cv/ilker-sevim-${filename}.pdf`)
-      expect(link).toHaveAttribute('download')
+    for (const [label, filename] of [[hero.downloadFlutterCv, 'flutter'], [hero.downloadIosCv, 'ios']]) {
+      const links = screen.getAllByRole('link', { name: new RegExp(`^${label}`) })
+      expect(links).toHaveLength(2)
+      for (const link of links) {
+        expect(link).toHaveAttribute('href', `/cv/ilker-sevim-${filename}.pdf`)
+        expect(link).toHaveAttribute('download', `ilker-sevim-${filename}.pdf`)
+        expect(link).toHaveTextContent(hero.cvMeta)
+      }
+    }
+  })
+
+  it('shows professional experience directly after the hero', async () => {
+    renderWithProviders(createElement(App))
+    const { experience } = getMessages('en')
+    const heading = await screen.findByRole('heading', { name: experience.title })
+    expect(heading.closest('section')?.id).toBe('experience')
+    expect(heading.closest('section')?.previousElementSibling?.tagName).toBe('SECTION')
+    for (const entry of experience.entries) {
+      expect(document.getElementById(`exp-${entry.id}`)).toHaveTextContent(entry.role)
     }
   })
 
@@ -41,7 +59,7 @@ describe('App integration', () => {
     expect(
       screen.getByRole('link', { name: getMessages('ar').nav.work }),
     ).toBeInTheDocument()
-    expect(screen.getByText(getMessages('ar').profile.role)).toBeInTheDocument()
+    expect(screen.getByText(roleText(getMessages('ar').profile.role))).toBeInTheDocument()
   })
 
   it('uses action labels without pressed state while toggling and persisting theme', async () => {
@@ -88,11 +106,12 @@ describe('App integration', () => {
     expect(await screen.findByRole('heading', { level: 1 })).toHaveTextContent(
       'İlker Sevim',
     )
-    expect(screen.getByText(messages.profile.role)).toBeInTheDocument()
+    expect(screen.getByText(roleText(messages.profile.role))).toBeInTheDocument()
     expect(screen.getByRole('heading', { name: messages.work.title })).toBeInTheDocument()
     expect(screen.getByRole('heading', { name: messages.skills.title })).toBeInTheDocument()
     expect(screen.getByRole('heading', { name: messages.about.title })).toBeInTheDocument()
-    expect(screen.getByRole('heading', { name: messages.contact.title })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: messages.profile.contactTitle })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: messages.experience.title })).toBeInTheDocument()
 
     await waitFor(() => {
       expect(document.documentElement.lang).toBe(locale)
