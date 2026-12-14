@@ -112,6 +112,12 @@
   .role {
     font-size: 1.1rem;
   }
+  .role > span {
+    display: block;
+  }
+  .separator {
+    display: none;
+  }
   .separator {
   margin-inline: 0.15em;
   font-weight: 400;

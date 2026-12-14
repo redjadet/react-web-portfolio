@@ -50,6 +50,7 @@ export function LanguageSwitcher({ open, onOpenChange }: Props) {
       >
         <span>{LOCALE_LABELS[locale]}</span>
         <span className="visually-hidden">
+          {' '}
           {t.a11y.languageMenu(LOCALE_NATIVE_NAMES[locale])}
         </span>
         <svg
