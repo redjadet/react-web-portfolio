@@ -1,5 +1,7 @@
 import type { Locale } from './locale'
-import type { Project, OpenSourceProject } from '../content/projects'
+import { buildProjects } from '../content/projectCatalog'
+import type { Project } from '../content/projects'
+import type { OpenSourceProject } from '../content/openSource'
 import type { SkillGroup } from '../content/skills'
 import {
   openSourceProjectsAr,
@@ -11,16 +13,7 @@ import {
   openSourceProjectsJa,
   openSourceProjectsTr,
   openSourceProjectsZh,
-  projectsAr,
-  projectsDe,
-  projectsEn,
-  projectsEs,
-  projectsFr,
-  projectsIt,
-  projectsJa,
-  projectsTr,
-  projectsZh,
-} from '../content/projects'
+} from '../content/openSource'
 import {
   skillGroupsAr,
   skillGroupsDe,
@@ -55,17 +48,17 @@ export type Messages = Omit<UiStrings, 'experience'> & {
 
 const legacy: Record<
   Locale,
-  Pick<Messages, 'projects' | 'openSourceProjects' | 'skillGroups'>
+  Pick<Messages, 'openSourceProjects' | 'skillGroups'>
 > = {
-  en: { projects: projectsEn, openSourceProjects: openSourceProjectsEn, skillGroups: skillGroupsEn },
-  tr: { projects: projectsTr, openSourceProjects: openSourceProjectsTr, skillGroups: skillGroupsTr },
-  fr: { projects: projectsFr, openSourceProjects: openSourceProjectsFr, skillGroups: skillGroupsFr },
-  es: { projects: projectsEs, openSourceProjects: openSourceProjectsEs, skillGroups: skillGroupsEs },
-  de: { projects: projectsDe, openSourceProjects: openSourceProjectsDe, skillGroups: skillGroupsDe },
-  it: { projects: projectsIt, openSourceProjects: openSourceProjectsIt, skillGroups: skillGroupsIt },
-  ar: { projects: projectsAr, openSourceProjects: openSourceProjectsAr, skillGroups: skillGroupsAr },
-  ja: { projects: projectsJa, openSourceProjects: openSourceProjectsJa, skillGroups: skillGroupsJa },
-  zh: { projects: projectsZh, openSourceProjects: openSourceProjectsZh, skillGroups: skillGroupsZh },
+  en: { openSourceProjects: openSourceProjectsEn, skillGroups: skillGroupsEn },
+  tr: { openSourceProjects: openSourceProjectsTr, skillGroups: skillGroupsTr },
+  fr: { openSourceProjects: openSourceProjectsFr, skillGroups: skillGroupsFr },
+  es: { openSourceProjects: openSourceProjectsEs, skillGroups: skillGroupsEs },
+  de: { openSourceProjects: openSourceProjectsDe, skillGroups: skillGroupsDe },
+  it: { openSourceProjects: openSourceProjectsIt, skillGroups: skillGroupsIt },
+  ar: { openSourceProjects: openSourceProjectsAr, skillGroups: skillGroupsAr },
+  ja: { openSourceProjects: openSourceProjectsJa, skillGroups: skillGroupsJa },
+  zh: { openSourceProjects: openSourceProjectsZh, skillGroups: skillGroupsZh },
 }
 
 const ui: Record<Locale, UiStrings> = { en, tr, fr, es, de, it, ar, ja, zh }
@@ -79,6 +72,7 @@ function compose(locale: Locale): Messages {
       entries: buildExperience(locale, strings.experience),
     },
     profile: profileCopy[locale],
+    projects: buildProjects(locale, strings.work.links),
     ...legacy[locale],
   }
 }

@@ -81,6 +81,7 @@ export const ar: UiStrings = {
       navigation: "اختبار التنقل",
       qa: "تحقق المتصفح",
       comparison: "مقارنة Flutter · SwiftUI · Compose",
+      counter: "مثال العدّاد (طابور دون اتصال)",
     },
   },
   packages: {

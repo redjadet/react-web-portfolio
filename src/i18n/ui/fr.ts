@@ -81,6 +81,7 @@ export const fr: UiStrings = {
       navigation: "Test de navigation",
       qa: "Validation navigateur",
       comparison: "Comparatif Flutter · SwiftUI · Compose",
+      counter: "Exemple du compteur (file hors ligne)",
     },
   },
   packages: {

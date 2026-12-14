@@ -14,6 +14,7 @@ export type WorkLinkKey =
   | 'navigation'
   | 'qa'
   | 'comparison'
+  | 'counter'
 
 /** Interface strings shared by every locale; long-form content lives in `src/content`. */
 export type UiStrings = {

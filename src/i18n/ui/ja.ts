@@ -81,6 +81,7 @@ export const ja: UiStrings = {
       navigation: "ナビゲーション回帰",
       qa: "ブラウザー検証",
       comparison: "Flutter · SwiftUI · Compose の比較",
+      counter: "カウンターの例（オフラインキュー）",
     },
   },
   packages: {

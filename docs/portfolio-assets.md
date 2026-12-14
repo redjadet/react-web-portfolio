@@ -4,19 +4,16 @@ App screenshots reviewed on 2026-10-20; CV PDFs refreshed on 2026-11-30 from the
 
 ## App screenshots
 
-| Site asset | Original source | Scope |
+Screenshots were re-encoded as WebP (quality 80–82) for page weight. Pixel content is unchanged from the sources below, except where noted. They illustrate the app UI; dated test runs provide execution evidence separately.
+
+| Site asset | Source | Scope |
 | --- | --- | --- |
-| [`public/projects/flutter-counter.png`](../public/projects/flutter-counter.png) | [Flutter counter screenshot](https://github.com/redjadet/flutter_bloc_app/blob/2992342d210b3b567e4429c0e640b474ae9f55a0/apps/mobile/assets/screenshots/small/counter_home.png) | 294 × 640; local counter controls. Historical screenshot, including its original debug badge and displayed date. |
-| [`public/projects/apple-feed.png`](../public/projects/apple-feed.png) | [Apple feed screenshot](https://github.com/redjadet/super_demo_ios/blob/e9d65eef2a996ef82a176db09bb7a16b8e100c7a/docs/screenshots/iphone/feed-light.png) | 1206 × 2622; iPhone reviewer feed fixture and bookmark actions. |
-| [`public/projects/android-feed.png`](../public/projects/android-feed.png) | [Android feed screenshot](https://github.com/redjadet/super_demo_android/blob/78940311bfb1ac1c8b3048dc37e6e1efe73392f5/docs/screenshots/android/feed.png) | 1080 × 2400; cached feed posts and offline state. |
+| [`public/projects/flutter-social-feed.webp`](../public/projects/flutter-social-feed.webp) | Captured 2026-12-14 from the [live Flutter demo](https://redjadet.github.io/flutter_bloc_app/) at 390 × 844 (2× DPR): Feature demos → Social feed demo. Release web build, no debug banner. | 780 × 1688; simulated, credential-free social feed. The repository also ships a debug-build capture at `apps/mobile/assets/screenshots/social_feed.png`. |
+| [`public/projects/apple-feed.webp`](../public/projects/apple-feed.webp) | [Apple feed screenshot](https://github.com/redjadet/super_demo_ios/blob/e9d65eef2a996ef82a176db09bb7a16b8e100c7a/docs/screenshots/iphone/feed-light.png), downscaled from 1206 × 2622. | 640 × 1391; iPhone reviewer feed fixture and bookmark actions. |
+| [`public/projects/android-feed.webp`](../public/projects/android-feed.webp) | [Android feed screenshot](https://github.com/redjadet/super_demo_android/blob/78940311bfb1ac1c8b3048dc37e6e1efe73392f5/docs/screenshots/android/feed.png), downscaled from 1080 × 2400. | 640 × 1422; cached feed posts and offline state. |
+| [`public/projects/react-site.webp`](../public/projects/react-site.webp) | Captured from this site at 390 × 844 in Chromium. | 640 × 1385; mobile hero. |
 
-Each local image was compared with the source bytes at the linked commit and matched. SHA-256:
-
-```text
-37febc1b7de14b1b780aa70f0f22edbbbd30c29f034acb683b3c4bae1283beeb  public/projects/flutter-counter.png
-0d5fa3002809bb4fe692e2e381da922ecb5106b1c328f1b3beecd678cd81665c  public/projects/apple-feed.png
-21668885c87ecb5121aa3c6b271a336334b57fe9f0bf2e621b12e160ac707498  public/projects/android-feed.png
-```
+The live demo has no deep link to the social feed (`/#/social-feed-demo` falls back to the counter home), so the card shows the in-demo path instead.
 
 ## CV downloads
 

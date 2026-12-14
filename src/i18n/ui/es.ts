@@ -81,6 +81,7 @@ export const es: UiStrings = {
       navigation: "Regresión de navegación",
       qa: "Validación del navegador",
       comparison: "Comparativa Flutter · SwiftUI · Compose",
+      counter: "Ejemplo del contador (cola offline)",
     },
   },
   packages: {

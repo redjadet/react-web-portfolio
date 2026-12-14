@@ -81,6 +81,7 @@ export const en: UiStrings = {
       navigation: "Navigation regression",
       qa: "Browser validation",
       comparison: "Flutter · SwiftUI · Compose comparison",
+      counter: "Counter example (offline queue)",
     },
   },
   packages: {

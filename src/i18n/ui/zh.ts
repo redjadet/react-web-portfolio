@@ -81,6 +81,7 @@ export const zh: UiStrings = {
       navigation: "导航回归",
       qa: "浏览器验证",
       comparison: "Flutter · SwiftUI · Compose 对比",
+      counter: "计数器示例（离线队列）",
     },
   },
   packages: {

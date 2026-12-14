@@ -81,6 +81,7 @@ export const tr: UiStrings = {
       navigation: "Menü regresyonu",
       qa: "Tarayıcı doğrulaması",
       comparison: "Flutter · SwiftUI · Compose karşılaştırması",
+      counter: "Sayaç örneği (çevrimdışı kuyruk)",
     },
   },
   packages: {
