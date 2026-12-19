@@ -3,7 +3,7 @@ import type { UiStrings } from './types'
 export const en: UiStrings = {
   meta: {
     title: "İlker Sevim | Senior Mobile Engineer – Flutter, iOS & Qt",
-    description: "Senior Mobile Engineer with 10+ years in mobile development. Flutter, native iOS, mobile architecture and release decisions. Based in Istanbul.",
+    description: "Senior Mobile Engineer with 10+ years in mobile development, focused on Flutter, native iOS and mobile architecture. Based in Istanbul, open to remote roles.",
     ogLocale: "en_US",
   },
   a11y: {
@@ -101,7 +101,7 @@ export const en: UiStrings = {
     title: "About & education",
     paragraphs: [
       "I start with the smallest release that solves the user’s problem. I measure where the app slows down and prioritize scale or performance work when a core flow is at risk. In a personal telemetry demo, I aggregate a 60 Hz stream in native code and update the display 4 times a second by default to limit UI work.",
-      "For example, I’d keep drafts and offline reads on the device and rely on the server for shared account state and payment confirmation. I’d let people browse as guests, ask them to sign in to sync across devices, and reserve subscriptions for features that deliver ongoing value.",
+      "For example, I’d keep drafts and offline reads on the device and rely on the server for shared account state and payment confirmation. In a reporting app, I’d let guests explore sample reports, ask users to sign in to save a report, and reserve scheduled delivery for subscribers.",
       "I have 1.5 years of commercial Flutter experience and 3 years of personal Flutter work.",
     ],
     location: "Location",

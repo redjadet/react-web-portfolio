@@ -140,8 +140,9 @@ const en: Copy = {
     summary:
       'Self-employed Flutter engineering. The public repositories on this site are my personal portfolio and open-source work; any client work is confidential and not shown.',
     highlights: [
+      'I kept shared business rules in Dart and used native Swift and Kotlin for biometrics and secure credential storage.',
       'Feature-based Flutter modules with Clean Architecture, BLoC / Cubit, repositories and dependency injection.',
-      'Swift and Kotlin Platform Channels for biometrics, secure credential storage and permission handling.',
+      'Integrated device permission handling through platform channels.',
       'JWT sessions with token refresh, offline caching, validated forms and reusable Dio networking.',
       'Firebase Analytics, Crashlytics and FCM, deep links with GoRouter, and automated tests with GitHub Actions checks.',
     ],
@@ -212,8 +213,9 @@ const tr: Copy = {
     summary:
       'Serbest çalışan Flutter mühendisliği. Bu sitedeki herkese açık depolar kişisel portfolyo ve açık kaynak çalışmalarımdır; müşteri işleri gizlidir ve gösterilmez.',
     highlights: [
+      'Ortak iş kurallarını Dart’ta tuttum. Biyometri ve kimlik bilgilerinin güvenli saklanması için platforma özgü Swift ve Kotlin kodu kullandım.',
       'Clean Architecture, BLoC / Cubit, repository ve bağımlılık enjeksiyonu ile özellik tabanlı Flutter modülleri.',
-      'Biyometri, güvenli kimlik bilgisi saklama ve izin yönetimi için Swift ve Kotlin Platform Channel entegrasyonları.',
+      'Cihaz izinlerini platform kanalları üzerinden yönettim.',
       'Token yenilemeli JWT oturumları, çevrimdışı önbellek, doğrulamalı formlar ve yeniden kullanılabilir Dio ağ katmanı.',
       'Firebase Analytics, Crashlytics ve FCM, GoRouter ile derin bağlantılar, GitHub Actions kontrolleriyle otomatik testler.',
     ],
@@ -284,8 +286,9 @@ const fr: Copy = {
     summary:
       'Ingénierie Flutter en indépendant. Les dépôts publics de ce site sont mon portfolio personnel et mes projets open source ; les éventuelles missions clients sont confidentielles et non présentées.',
     highlights: [
+      'J’ai gardé les règles métier communes en Dart et utilisé du code natif en Swift et Kotlin pour la biométrie et le stockage sécurisé des identifiants.',
       'Modules Flutter par fonctionnalité avec Clean Architecture, BLoC / Cubit, dépôts et injection de dépendances.',
-      'Platform Channels Swift et Kotlin pour la biométrie, le stockage sécurisé des identifiants et les permissions.',
+      'Gestion des autorisations de l’appareil via les canaux de plateforme.',
       'Sessions JWT avec rafraîchissement de jeton, cache hors ligne, formulaires validés et couche réseau Dio réutilisable.',
       'Firebase Analytics, Crashlytics et FCM, liens profonds avec GoRouter, tests automatisés et contrôles GitHub Actions.',
     ],
@@ -356,8 +359,9 @@ const es: Copy = {
     summary:
       'Ingeniería Flutter por cuenta propia. Los repositorios públicos de este sitio son mi portafolio personal y mi trabajo open source; el trabajo para clientes, si lo hay, es confidencial y no se muestra.',
     highlights: [
+      'Mantuve las reglas de negocio compartidas en Dart y usé código nativo en Swift y Kotlin para la biometría y el almacenamiento seguro de credenciales.',
       'Módulos Flutter por funcionalidad con Clean Architecture, BLoC / Cubit, repositorios e inyección de dependencias.',
-      'Platform Channels de Swift y Kotlin para biometría, almacenamiento seguro de credenciales y permisos.',
+      'Integré la gestión de permisos del dispositivo mediante canales de plataforma.',
       'Sesiones JWT con renovación de token, caché sin conexión, formularios validados y capa de red Dio reutilizable.',
       'Firebase Analytics, Crashlytics y FCM, enlaces profundos con GoRouter, pruebas automatizadas y comprobaciones con GitHub Actions.',
     ],
@@ -428,8 +432,9 @@ const de: Copy = {
     summary:
       'Selbstständige Flutter-Entwicklung. Die öffentlichen Repositories auf dieser Seite sind mein persönliches Portfolio und Open-Source-Arbeit; Kundenprojekte sind vertraulich und werden nicht gezeigt.',
     highlights: [
+      'Gemeinsame Geschäftsregeln blieben in Dart. Für Biometrie und die sichere Speicherung von Zugangsdaten nutzte ich nativen Swift- und Kotlin-Code.',
       'Feature-basierte Flutter-Module mit Clean Architecture, BLoC / Cubit, Repositories und Dependency Injection.',
-      'Swift- und Kotlin-Platform-Channels für Biometrie, sichere Speicherung von Zugangsdaten und Berechtigungen.',
+      'Geräteberechtigungen über Platform Channels eingebunden.',
       'JWT-Sitzungen mit Token-Refresh, Offline-Cache, validierte Formulare und wiederverwendbare Dio-Netzwerkschicht.',
       'Firebase Analytics, Crashlytics und FCM, Deep Links mit GoRouter, automatisierte Tests und GitHub-Actions-Prüfungen.',
     ],
@@ -500,8 +505,9 @@ const it: Copy = {
     summary:
       'Ingegneria Flutter in proprio. I repository pubblici di questo sito sono il mio portfolio personale e il mio lavoro open source; l’eventuale lavoro per clienti è riservato e non viene mostrato.',
     highlights: [
+      'Ho mantenuto in Dart le regole di business condivise e ho usato codice nativo in Swift e Kotlin per la biometria e l’archiviazione sicura delle credenziali.',
       'Moduli Flutter per funzionalità con Clean Architecture, BLoC / Cubit, repository e dependency injection.',
-      'Platform Channels Swift e Kotlin per biometria, archiviazione sicura delle credenziali e permessi.',
+      'Ho gestito i permessi del dispositivo tramite i canali di piattaforma.',
       'Sessioni JWT con rinnovo del token, cache offline, form validati e livello di rete Dio riutilizzabile.',
       'Firebase Analytics, Crashlytics e FCM, deep link con GoRouter, test automatici e controlli con GitHub Actions.',
     ],
@@ -572,8 +578,9 @@ const ar: Copy = {
     summary:
       'هندسة Flutter كعمل حر. المستودعات العامة في هذا الموقع هي أعمالي الشخصية ومشاريعي مفتوحة المصدر؛ أما أي عمل للعملاء فهو سري ولا يُعرض.',
     highlights: [
+      'أبقيت قواعد العمل المشتركة في Dart، واستخدمت شيفرة أصلية بلُغتي Swift وKotlin للقياسات الحيوية وتخزين بيانات الاعتماد بأمان.',
       'وحدات Flutter قائمة على الميزات مع Clean Architecture وBLoC / Cubit والمستودعات وحقن التبعيات.',
-      'قنوات منصة Swift وKotlin للقياسات الحيوية وتخزين بيانات الاعتماد الآمن وإدارة الأذونات.',
+      'ربطت إدارة أذونات الجهاز بالتطبيق عبر قنوات المنصة.',
       'جلسات JWT مع تجديد الرمز وتخزين مؤقت دون اتصال ونماذج مُتحقق منها وطبقة شبكة Dio قابلة لإعادة الاستخدام.',
       'Firebase Analytics وCrashlytics وFCM وروابط عميقة مع GoRouter واختبارات آلية وفحوصات GitHub Actions.',
     ],
@@ -644,8 +651,9 @@ const ja: Copy = {
     summary:
       '個人事業としての Flutter 開発。このサイトの公開リポジトリは個人ポートフォリオとオープンソース活動であり、クライアント案件があれば機密のため掲載していません。',
     highlights: [
+      '共通のビジネスルールは Dart にまとめ、生体認証と認証情報の安全な保存には Swift と Kotlin のネイティブコードを使いました。',
       'Clean Architecture、BLoC / Cubit、リポジトリ、依存性注入による機能単位の Flutter モジュール。',
-      '生体認証、認証情報の安全な保存、権限処理のための Swift / Kotlin Platform Channel。',
+      '端末の権限処理はプラットフォームチャネル経由で実装。',
       'トークン更新付き JWT セッション、オフラインキャッシュ、検証付きフォーム、再利用可能な Dio ネットワーク層。',
       'Firebase Analytics・Crashlytics・FCM、GoRouter によるディープリンク、自動テストと GitHub Actions のチェック。',
     ],
@@ -716,8 +724,9 @@ const zh: Copy = {
     summary:
       '个人从业的 Flutter 开发。本站公开仓库为个人作品集与开源项目；如有客户项目，均属保密，不予展示。',
     highlights: [
+      '我把共用的业务规则放在 Dart 中，使用原生 Swift 和 Kotlin 代码处理生物识别和凭据的安全存储。',
       '基于 Clean Architecture、BLoC / Cubit、仓库层与依赖注入的功能模块化 Flutter 架构。',
-      '使用 Swift 与 Kotlin Platform Channel 实现生物识别、凭据安全存储与权限处理。',
+      '通过平台通道接入设备权限管理。',
       '带令牌刷新的 JWT 会话、离线缓存、表单校验与可复用的 Dio 网络层。',
       'Firebase Analytics、Crashlytics 与 FCM，基于 GoRouter 的深度链接，自动化测试与 GitHub Actions 检查。',
     ],

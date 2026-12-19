@@ -3,7 +3,7 @@ import type { UiStrings } from './types'
 export const tr: UiStrings = {
   meta: {
     title: "İlker Sevim | Kıdemli Mobil Yazılım Mühendisi – Flutter, iOS ve Qt",
-    description: "10 yılı aşkın mobil yazılım deneyimi olan kıdemli mühendis. Flutter, native iOS, mobil mimari ve sürüm kararları. İstanbul’da yaşıyorum.",
+    description: "Flutter, native iOS ve mobil mimariye odaklanan kıdemli mühendis. Mobil yazılımda 10 yılı aşkın deneyim. İstanbul’da yaşıyorum ve uzaktan çalışmaya açığım.",
     ogLocale: "tr_TR",
   },
   a11y: {
@@ -101,7 +101,7 @@ export const tr: UiStrings = {
     title: "Hakkımda",
     paragraphs: [
       "Kullanıcının sorununu çözen en küçük sürümle başlarım. Uygulamanın nerede yavaşladığını ölçer, temel bir akış tehlikeye girdiğinde ölçek ve performans çalışmalarına öncelik veririm. Kişisel telemetri demomda 60 Hz’lik veri akışını native kodda birleştiriyor ve arayüzün iş yükünü azaltmak için ekranı varsayılan olarak saniyede 4 kez güncelliyorum.",
-      "Örneğin, taslakları ve çevrimdışı okumayı cihazda tutar, paylaşılan hesap durumunu ve ödeme onayını sunucuya bırakırdım. Gezinmeyi misafirlere açık tutar, cihazlar arası eşitleme için giriş isterdim. Aboneliği yalnızca sürekli değer sağlayan özellikler için gerekli görürdüm.",
+      "Örneğin, taslakları ve çevrimdışı okumayı cihazda tutar, paylaşılan hesap durumunu ve ödeme onayını sunucuya bırakırdım. Bir raporlama uygulamasında misafirlerin örnek raporları incelemesine izin verir, rapor kaydetmek için giriş ister, zamanlanmış gönderimi abonelere sunardım.",
       "Flutter ile 1,5 yıl ticari deneyimim var. Kişisel Flutter çalışmalarım 3 yıllık bir dönemi kapsıyor.",
     ],
     location: "Konum",

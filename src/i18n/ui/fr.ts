@@ -3,7 +3,7 @@ import type { UiStrings } from './types'
 export const fr: UiStrings = {
   meta: {
     title: "İlker Sevim | Ingénieur mobile senior – Flutter, iOS et Qt",
-    description: "Ingénieur mobile senior à Istanbul, avec plus de 10 ans d’expérience. Flutter, iOS natif, architecture mobile et décisions de mise en production.",
+    description: "Ingénieur mobile senior, plus de 10 ans d’expérience. Flutter, iOS natif et architecture mobile. Basé à Istanbul, ouvert au télétravail.",
     ogLocale: "fr_FR",
   },
   a11y: {
@@ -101,7 +101,7 @@ export const fr: UiStrings = {
     title: "À propos et formation",
     paragraphs: [
       "Je commence par la version la plus simple qui résout le problème de l’utilisateur. Je mesure les ralentissements et je donne la priorité aux performances ou à la montée en charge si un parcours essentiel est menacé. Dans une démo personnelle de télémétrie, j’agrège un flux à 60 Hz dans le code natif et je limite par défaut l’affichage à 4 mises à jour par seconde pour réduire la charge de l’interface.",
-      "Par exemple, je garderais les brouillons et la lecture hors ligne sur l’appareil. Je confierais au serveur l’état du compte partagé entre appareils et la confirmation des paiements. Je laisserais les visiteurs parcourir l’app, demanderais une connexion pour synchroniser les appareils et réserverais l’abonnement aux fonctions qui apportent une valeur dans la durée.",
+      "Par exemple, je garderais les brouillons et la lecture hors ligne sur l’appareil, et confierais au serveur l’état du compte partagé entre appareils et la confirmation des paiements. Dans une app de rapports, je laisserais les visiteurs consulter des exemples, demanderais de se connecter pour enregistrer un rapport et réserverais l’envoi programmé aux abonnés.",
       "J’ai 1,5 an d’expérience professionnelle avec Flutter. Ma pratique personnelle de Flutter s’étend sur 3 ans.",
     ],
     location: "Localisation",

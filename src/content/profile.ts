@@ -26,7 +26,7 @@ export const profile = {
 export const profileCopyEn: ProfileCopy = {
   role: 'Senior Mobile Engineer | Flutter & Native iOS',
   headline:
-    'I build Flutter and native iOS apps and decide what to ship now, what code to share, and what needs more work before release. I bring 10+ years of experience in mobile engineering.',
+    'I help teams decide when sharing code speeds up delivery and when native features are worth the extra work. I bring 10+ years in mobile engineering, from payments to secure communications.',
   basedLine: 'Based in Istanbul, Türkiye · UTC+3',
   availabilityLine: 'Available for remote, hybrid and contract opportunities.',
   location: 'Istanbul, Türkiye · UTC+3',
@@ -39,7 +39,7 @@ export const profileCopyEn: ProfileCopy = {
 export const profileCopyTr: ProfileCopy = {
   role: 'Kıdemli Mobil Yazılım Mühendisi | Flutter ve Native iOS',
   headline:
-    'Flutter ve native iOS uygulamaları geliştiriyorum. Hangi özellikleri şimdi yayımlayacağıma, hangi kodu paylaşacağıma ve nelerin yayından önce ek çalışma gerektirdiğine karar veriyorum. Mobil yazılımda 10 yılı aşkın deneyimim var.',
+    'Ortak kodun geliştirmeyi ne zaman hızlandırdığına, hangi platforma özgü özelliklerin ise ek emeğe değdiğine ekiplerle birlikte karar veriyorum. Ödeme sistemlerinden güvenli iletişime kadar mobil yazılımda 10 yılı aşkın deneyimim var.',
   basedLine: 'İstanbul, Türkiye · UTC+3',
   availabilityLine:
     'Uzaktan, hibrit ve sözleşmeli çalışma fırsatlarına açığım.',
@@ -53,7 +53,7 @@ export const profileCopyTr: ProfileCopy = {
 export const profileCopyFr: ProfileCopy = {
   role: 'Ingénieur mobile senior | Flutter et iOS natif',
   headline:
-    'Je développe des apps Flutter et iOS natives. Je choisis ce qui peut sortir maintenant, le code à partager et ce qui demande du travail avant la sortie. Je travaille dans le mobile depuis plus de 10 ans.',
+    'J’aide les équipes à décider quand le partage de code accélère la livraison et quand des fonctions natives justifient le travail supplémentaire. J’ai plus de 10 ans d’expérience en développement mobile, des paiements aux communications sécurisées.',
   basedLine: 'Basé à Istanbul, Türkiye · UTC+3',
   availabilityLine:
     'Disponible pour des missions à distance, hybrides et en contrat.',
@@ -67,7 +67,7 @@ export const profileCopyFr: ProfileCopy = {
 export const profileCopyEs: ProfileCopy = {
   role: 'Ingeniero móvil sénior | Flutter e iOS nativo',
   headline:
-    'Desarrollo apps con Flutter y para iOS nativo. Decido qué publicar ahora, qué código compartir y qué necesita más trabajo antes del lanzamiento. Tengo más de 10 años de experiencia en ingeniería móvil.',
+    'Ayudo a los equipos a decidir cuándo compartir código acelera la entrega y cuándo vale la pena el trabajo adicional de desarrollar funciones nativas. Tengo más de 10 años de experiencia en ingeniería móvil, desde pagos hasta comunicaciones seguras.',
   basedLine: 'Con sede en Estambul, Türkiye · UTC+3',
   availabilityLine:
     'Disponible para oportunidades remotas, híbridas y por contrato.',
@@ -81,7 +81,7 @@ export const profileCopyEs: ProfileCopy = {
 export const profileCopyDe: ProfileCopy = {
   role: 'Senior Mobile Engineer | Flutter & natives iOS',
   headline:
-    'Ich entwickle Flutter-Apps und native iOS-Apps. Ich entscheide, was jetzt veröffentlicht werden kann, welcher Code sich gemeinsam nutzen lässt und was vor dem Release noch Arbeit braucht. In der mobilen Entwicklung arbeite ich seit über 10 Jahren.',
+    'Ich helfe Teams zu entscheiden, wann gemeinsamer Code die Auslieferung beschleunigt und wann native Funktionen den zusätzlichen Aufwand wert sind. Ich bringe über 10 Jahre Erfahrung in der mobilen Entwicklung mit, vom Zahlungsverkehr bis zur sicheren Kommunikation.',
   basedLine: 'Ansässig in Istanbul, Türkiye · UTC+3',
   availabilityLine: 'Verfügbar für Remote-, Hybrid- und Vertragsprojekte.',
   location: 'Istanbul, Türkiye · UTC+3',
@@ -94,7 +94,7 @@ export const profileCopyDe: ProfileCopy = {
 export const profileCopyIt: ProfileCopy = {
   role: 'Senior Mobile Engineer | Flutter e iOS nativo',
   headline:
-    'Sviluppo app con Flutter e per iOS nativo. Decido cosa rilasciare subito, quale codice condividere e cosa richiede altro lavoro prima del rilascio. Ho oltre 10 anni di esperienza nello sviluppo mobile.',
+    'Aiuto i team a decidere quando condividere il codice accelera il rilascio e quando le funzionalità native valgono il lavoro in più. Ho oltre 10 anni di esperienza nello sviluppo mobile, dai pagamenti alle comunicazioni sicure.',
   basedLine: 'Sede a Istanbul, Türkiye · UTC+3',
   availabilityLine: 'Disponibile per opportunità remote, ibride e a contratto.',
   location: 'Istanbul, Türkiye · UTC+3',
@@ -107,7 +107,7 @@ export const profileCopyIt: ProfileCopy = {
 export const profileCopyAr: ProfileCopy = {
   role: 'مهندس تطبيقات جوال أول | Flutter وiOS الأصلي',
   headline:
-    'أطوّر تطبيقات باستخدام Flutter وتطبيقات iOS أصلية. أحدد ما يمكن إصداره الآن، وأي شيفرة يمكن مشاركتها، وما يحتاج إلى مزيد من العمل قبل الإصدار. لديّ أكثر من 10 سنوات من الخبرة في هندسة تطبيقات الجوال.',
+    'أساعد الفرق على تحديد متى تسرّع مشاركة الشيفرة تسليم التطبيق، ومتى تستحق الميزات الأصلية جهدًا إضافيًا. لديّ أكثر من 10 سنوات من الخبرة في هندسة تطبيقات الجوال، من المدفوعات إلى التواصل الآمن.',
   basedLine: 'مقيم في إسطنبول، تركيا · UTC+3',
   availabilityLine: 'متاح لفرص العمل عن بُعد والهجينة والتعاقدية.',
   location: 'إسطنبول، تركيا · UTC+3',
@@ -120,7 +120,7 @@ export const profileCopyAr: ProfileCopy = {
 export const profileCopyJa: ProfileCopy = {
   role: 'シニアモバイルエンジニア | Flutter とネイティブ iOS',
   headline:
-    'Flutter とネイティブ iOS のアプリを開発しています。何を先にリリースするか、どのコードを共通化するか、リリース前に何を改善するかを判断します。モバイル開発の経験は 10 年以上です。',
+    'コードを共有すれば開発が速くなる場面と、手間をかけてでもネイティブ機能を使うべき場面を、チームと一緒に見極めます。決済からセキュアな通信まで、モバイル開発に 10 年以上携わってきました。',
   basedLine: 'トルコ・イスタンブール在住 · UTC+3',
   availabilityLine: 'リモート、ハイブリッド、契約ベースの案件に対応可能です。',
   location: 'トルコ・イスタンブール · UTC+3',
@@ -133,7 +133,7 @@ export const profileCopyJa: ProfileCopy = {
 export const profileCopyZh: ProfileCopy = {
   role: '高级移动工程师 | Flutter 与原生 iOS',
   headline:
-    '我开发 Flutter 和原生 iOS 应用，判断哪些功能可以先上线、哪些代码值得共用、哪些工作必须在上线前完成。我有 10 年以上的移动开发经验。',
+    '我帮助团队判断何时共享代码能加快交付，何时原生功能值得投入额外的开发时间。从支付到安全通信，我有 10 年以上的移动开发经验。',
   basedLine: '常驻土耳其伊斯坦布尔 · UTC+3',
   availabilityLine: '可接受远程、混合办公及合同制机会。',
   location: '土耳其伊斯坦布尔 · UTC+3',
