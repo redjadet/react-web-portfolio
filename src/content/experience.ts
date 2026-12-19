@@ -53,7 +53,7 @@ export const experienceBase: ExperienceBase[] = [
     end: '2024-01',
     place: 'remote',
     compact: false,
-    leadFrom: 0,
+    leadFrom: 2,
     tech: ['iOS', 'WebRTC', 'End-to-end encryption', 'Offline sync', 'CI/CD'],
     links: [
       { label: 'RealTyme · App Store', href: 'https://apps.apple.com/app/id1534277077' },
@@ -153,26 +153,26 @@ const en: Copy = {
     highlights: [
       'Implemented features and fixed defects across WebRTC audio / video, real-time synchronization and offline access.',
       'Implemented end-to-end encryption for application data and media files.',
-      'Built UI that shows operation status and lets users retry failed operations.',
+      'I added automatic retries on app relaunch and showed users the outcome of failed operations.',
       'Contributed automated tests, CI/CD and peer reviews with product and engineering partners.',
     ],
   },
   inventiv: {
     role: 'Lead iOS & Flutter Developer',
     summary:
-      'Led iOS development for the MultiPay, GastroPay and Buddy Performance apps, and introduced Flutter through prototypes, evaluation and training.',
+      'I built Flutter prototypes to compare code reuse and maintenance with native delivery. The team kept separate native iOS and Android apps over concerns about production readiness.',
     highlights: [
-      'Led mobile development, coordinated engineers and mentored team members.',
-      'Built Flutter prototypes with REST APIs, Firebase and secure local storage; compared BLoC / Cubit, Provider and Riverpod; presented native-versus-Flutter trade-offs and trained iOS and Android developers.',
+      'I proposed keeping API versions available in parallel during transitions so a forced app update wouldn’t interrupt checkout.',
+      'I led iOS development for MultiPay, GastroPay and Buddy Performance and trained iOS and Android developers in Flutter.',
       'Built and published the MultiPay iOS SDK through CocoaPods, with Markdown integration documentation.',
       'Automated MultiPay and GastroPay builds and releases with Fastlane, Ruby / shell scripts, Azure DevOps and GitHub Actions.',
     ],
   },
   ericsson: {
     role: 'Lead iOS Developer',
-    summary: 'Built Mailim (Yaani Mail) for iPhone and iPad from scratch.',
+    summary:
+      'I built Turkcell’s Mailim (Yaani Mail) from scratch with design and engineering teams, using one offline-first codebase for iPhone and iPad.',
     highlights: [
-      'Designed an offline-first architecture shared across iPhone and iPad.',
       'Worked with design and software teams on architecture, API contracts and UI / UX in a Scrum workflow.',
       'Used Swift 5, Objective-C, Realm and CocoaPods.',
     ],
@@ -225,26 +225,26 @@ const tr: Copy = {
     highlights: [
       'WebRTC ses / video, gerçek zamanlı senkronizasyon ve çevrimdışı erişim alanlarında özellik geliştirdim, hata giderdim.',
       'Uygulama verileri ve medya dosyaları için uçtan uca şifrelemeyi uyguladım.',
-      'İşlem durumunu gösteren ve başarısız işlemleri yeniden denemeye izin veren arayüz geliştirdim.',
+      'Uygulama yeniden açıldığında başarısız işlemleri otomatik olarak yeniden denemeyi ve sonucu kullanıcıya göstermeyi sağladım.',
       'Ürün ve mühendislik ortaklarıyla otomatik testlere, CI/CD’ye ve kod incelemelerine katkıda bulundum.',
     ],
   },
   inventiv: {
     role: 'Lider iOS ve Flutter Geliştirici',
     summary:
-      'MultiPay, GastroPay ve Buddy Performance uygulamalarının iOS geliştirmesine liderlik ettim; Flutter’ı prototipler, değerlendirme ve eğitimle ekibe tanıttım.',
+      'Kod paylaşımı ve bakım açısından Flutter’ı native geliştirmeyle karşılaştırmak için prototipler hazırladım. Ekip, Flutter’ın üretime hazır olup olmadığına dair kaygılar nedeniyle ayrı native iOS ve Android uygulamalarını korudu.',
     highlights: [
-      'Mobil geliştirmeye liderlik ettim, mühendisleri koordine ettim ve ekip arkadaşlarına mentorluk yaptım.',
-      'REST API, Firebase ve güvenli yerel depolama ile Flutter prototipleri geliştirdim; BLoC / Cubit, Provider ve Riverpod’u karşılaştırdım; native ve Flutter ödünleşimlerini sundum, iOS ve Android geliştiricilerini eğittim.',
+      'Zorunlu uygulama güncellemelerinin ödeme akışını kesintiye uğratmaması için geçiş dönemlerinde API sürümlerini eşzamanlı olarak açık tutmayı önerdim.',
+      'MultiPay, GastroPay ve Buddy Performance’ın iOS geliştirmesine liderlik ettim. iOS ve Android geliştiricilerine Flutter eğitimi verdim.',
       'MultiPay iOS SDK’sını geliştirip CocoaPods üzerinden yayımladım; Markdown entegrasyon dokümantasyonu yazdım.',
       'MultiPay ve GastroPay derleme ve yayın süreçlerini Fastlane, Ruby / shell betikleri, Azure DevOps ve GitHub Actions ile otomatikleştirdim.',
     ],
   },
   ericsson: {
     role: 'Lider iOS Geliştirici',
-    summary: 'Mailim’i (Yaani Mail) iPhone ve iPad için sıfırdan geliştirdim.',
+    summary:
+      'Turkcell’in Mailim (Yaani Mail) uygulamasını tasarım ve yazılım ekipleriyle sıfırdan geliştirdim. iPhone ve iPad için tek, çevrimdışı öncelikli bir kod tabanı kullandım.',
     highlights: [
-      'iPhone ve iPad arasında paylaşılan, çevrimdışı öncelikli bir mimari tasarladım.',
       'Scrum akışında tasarım ve yazılım ekipleriyle mimari, API sözleşmeleri ve UI / UX üzerinde çalıştım.',
       'Swift 5, Objective-C, Realm ve CocoaPods kullandım.',
     ],
@@ -297,26 +297,26 @@ const fr: Copy = {
     highlights: [
       'Fonctionnalités et corrections autour de l’audio / vidéo WebRTC, de la synchronisation en temps réel et de l’accès hors ligne.',
       'Chiffrement de bout en bout des données applicatives et des fichiers multimédias.',
-      'Interface affichant l’état des opérations et permettant de relancer celles qui échouent.',
+      'J’ai ajouté la relance automatique des opérations en échec à la réouverture de l’app et affiché leur résultat aux utilisateurs.',
       'Contribution aux tests automatisés, au CI/CD et aux revues de code avec les équipes produit et ingénierie.',
     ],
   },
   inventiv: {
     role: 'Développeur iOS et Flutter lead',
     summary:
-      'Direction du développement iOS des apps MultiPay, GastroPay et Buddy Performance ; introduction de Flutter via prototypes, évaluation et formation.',
+      'J’ai créé des prototypes Flutter pour comparer la réutilisation du code et la maintenance avec une approche native. L’équipe a conservé des apps natives distinctes pour iOS et Android, car la mise en production avec Flutter soulevait encore des réserves.',
     highlights: [
-      'Direction du développement mobile, coordination des ingénieurs et mentorat.',
-      'Prototypes Flutter (API REST, Firebase, stockage local sécurisé) ; comparaison BLoC / Cubit, Provider et Riverpod ; arbitrages natif contre Flutter et formation de développeurs iOS et Android.',
+      'J’ai proposé de maintenir plusieurs versions de l’API en parallèle pendant les transitions pour éviter qu’une mise à jour obligatoire de l’app n’interrompe le paiement.',
+      'J’ai dirigé le développement iOS de MultiPay, GastroPay et Buddy Performance et formé les développeurs iOS et Android à Flutter.',
       'Création et publication du SDK iOS MultiPay via CocoaPods, avec documentation d’intégration en Markdown.',
       'Automatisation des builds et publications MultiPay et GastroPay avec Fastlane, scripts Ruby / shell, Azure DevOps et GitHub Actions.',
     ],
   },
   ericsson: {
     role: 'Développeur iOS lead',
-    summary: 'Création de Mailim (Yaani Mail) pour iPhone et iPad, de zéro.',
+    summary:
+      'J’ai créé Mailim (Yaani Mail) pour Turkcell avec les équipes de design et de développement. Une seule base de code pour iPhone et iPad permettait à l’app de fonctionner hors ligne.',
     highlights: [
-      'Architecture « offline first » partagée entre iPhone et iPad.',
       'Travail avec les équipes design et logicielles sur l’architecture, les contrats d’API et l’UI / UX, en Scrum.',
       'Swift 5, Objective-C, Realm et CocoaPods.',
     ],
@@ -369,26 +369,26 @@ const es: Copy = {
     highlights: [
       'Implementé funciones y corregí errores en audio / vídeo WebRTC, sincronización en tiempo real y acceso sin conexión.',
       'Implementé cifrado de extremo a extremo para datos y archivos multimedia.',
-      'Creé una interfaz que muestra el estado de las operaciones y permite reintentar las que fallan.',
+      'Añadí reintentos automáticos al volver a abrir la app y mostré a los usuarios el resultado de las operaciones fallidas.',
       'Contribuí con pruebas automatizadas, CI/CD y revisiones de código junto a producto e ingeniería.',
     ],
   },
   inventiv: {
     role: 'Desarrollador líder de iOS y Flutter',
     summary:
-      'Lideré el desarrollo iOS de MultiPay, GastroPay y Buddy Performance e introduje Flutter mediante prototipos, evaluación y formación.',
+      'Creé prototipos con Flutter para comparar la reutilización de código y el mantenimiento con el desarrollo nativo. El equipo mantuvo apps nativas separadas para iOS y Android por dudas sobre la preparación de Flutter para producción.',
     highlights: [
-      'Lideré el desarrollo móvil, coordiné ingenieros y mentoricé al equipo.',
-      'Creé prototipos Flutter con APIs REST, Firebase y almacenamiento local seguro; comparé BLoC / Cubit, Provider y Riverpod; presenté las ventajas y desventajas entre nativo y Flutter y formé a desarrolladores iOS y Android.',
+      'Propuse mantener versiones de la API en paralelo durante las transiciones para que una actualización obligatoria de la app no interrumpiera el pago.',
+      'Lideré el desarrollo iOS de MultiPay, GastroPay y Buddy Performance y formé a desarrolladores de iOS y Android en Flutter.',
       'Construí y publiqué el SDK iOS de MultiPay con CocoaPods, con documentación de integración en Markdown.',
       'Automaticé compilaciones y lanzamientos de MultiPay y GastroPay con Fastlane, scripts Ruby / shell, Azure DevOps y GitHub Actions.',
     ],
   },
   ericsson: {
     role: 'Desarrollador líder de iOS',
-    summary: 'Creé Mailim (Yaani Mail) para iPhone y iPad desde cero.',
+    summary:
+      'Creé Mailim (Yaani Mail) de Turkcell desde cero con los equipos de diseño e ingeniería. Usé una sola base de código con funcionamiento sin conexión como prioridad para iPhone y iPad.',
     highlights: [
-      'Diseñé una arquitectura offline-first compartida entre iPhone y iPad.',
       'Trabajé con equipos de diseño y software en arquitectura, contratos de API y UI / UX con Scrum.',
       'Usé Swift 5, Objective-C, Realm y CocoaPods.',
     ],
@@ -441,26 +441,26 @@ const de: Copy = {
     highlights: [
       'Features und Fehlerbehebungen rund um WebRTC-Audio / -Video, Echtzeit-Synchronisation und Offline-Zugriff.',
       'Ende-zu-Ende-Verschlüsselung für Anwendungsdaten und Mediendateien.',
-      'Oberfläche, die den Status von Vorgängen anzeigt und das Wiederholen fehlgeschlagener Vorgänge erlaubt.',
+      'Ich ließ fehlgeschlagene Vorgänge beim Neustart der App automatisch wiederholen und machte das Ergebnis für Nutzer sichtbar.',
       'Beitrag zu automatisierten Tests, CI/CD und Code-Reviews mit Produkt- und Engineering-Partnern.',
     ],
   },
   inventiv: {
     role: 'Lead iOS- & Flutter-Entwickler',
     summary:
-      'Leitung der iOS-Entwicklung für MultiPay, GastroPay und Buddy Performance; Einführung von Flutter durch Prototypen, Evaluierung und Schulung.',
+      'Mit Flutter-Prototypen verglich ich Code-Wiederverwendung und Wartungsaufwand mit der nativen Entwicklung. Wegen Bedenken zur Produktionsreife behielt das Team separate native Apps für iOS und Android bei.',
     highlights: [
-      'Leitung der mobilen Entwicklung, Koordination der Entwickler und Mentoring im Team.',
-      'Flutter-Prototypen mit REST-APIs, Firebase und sicherem lokalem Speicher; Vergleich von BLoC / Cubit, Provider und Riverpod; Abwägung nativ gegen Flutter und Schulung von iOS- und Android-Entwicklern.',
+      'Ich schlug vor, API-Versionen während der Umstellung parallel verfügbar zu halten, damit ein erzwungenes App-Update den Bezahlvorgang nicht unterbricht.',
+      'Ich leitete die iOS-Entwicklung für MultiPay, GastroPay und Buddy Performance und schulte iOS- und Android-Entwickler in Flutter.',
       'MultiPay-iOS-SDK entwickelt und über CocoaPods veröffentlicht, mit Integrationsdokumentation in Markdown.',
       'Builds und Releases von MultiPay und GastroPay mit Fastlane, Ruby- / Shell-Skripten, Azure DevOps und GitHub Actions automatisiert.',
     ],
   },
   ericsson: {
     role: 'Lead iOS-Entwickler',
-    summary: 'Mailim (Yaani Mail) für iPhone und iPad von Grund auf entwickelt.',
+    summary:
+      'Mit den Design- und Entwicklungsteams baute ich Turkcells Mailim (Yaani Mail) von Grund auf. iPhone und iPad nutzten dieselbe Offline-First-Codebasis.',
     highlights: [
-      'Offline-First-Architektur, geteilt zwischen iPhone und iPad.',
       'Zusammenarbeit mit Design- und Softwareteams zu Architektur, API-Verträgen und UI / UX im Scrum-Prozess.',
       'Swift 5, Objective-C, Realm und CocoaPods.',
     ],
@@ -513,26 +513,26 @@ const it: Copy = {
     highlights: [
       'Funzionalità e correzioni su audio / video WebRTC, sincronizzazione in tempo reale e accesso offline.',
       'Crittografia end-to-end per dati applicativi e file multimediali.',
-      'Interfaccia che mostra lo stato delle operazioni e permette di riprovare quelle fallite.',
+      'Ho aggiunto tentativi automatici per le operazioni fallite al riavvio dell’app e ne ho mostrato l’esito agli utenti.',
       'Contributo a test automatici, CI/CD e code review con prodotto e ingegneria.',
     ],
   },
   inventiv: {
     role: 'Lead iOS e Flutter Developer',
     summary:
-      'Ho guidato lo sviluppo iOS di MultiPay, GastroPay e Buddy Performance e introdotto Flutter con prototipi, valutazioni e formazione.',
+      'Ho realizzato prototipi Flutter per confrontare il riuso del codice e la manutenzione con lo sviluppo nativo. Il team ha mantenuto app native separate per iOS e Android per dubbi sulla maturità di Flutter per la produzione.',
     highlights: [
-      'Guida dello sviluppo mobile, coordinamento degli ingegneri e mentoring del team.',
-      'Prototipi Flutter con API REST, Firebase e archiviazione locale sicura; confronto tra BLoC / Cubit, Provider e Riverpod; trade-off tra nativo e Flutter e formazione di sviluppatori iOS e Android.',
+      'Ho proposto di mantenere attive più versioni dell’API durante le transizioni, così che un aggiornamento obbligatorio dell’app non interrompesse il pagamento.',
+      'Ho guidato lo sviluppo iOS di MultiPay, GastroPay e Buddy Performance e formato gli sviluppatori iOS e Android su Flutter.',
       'Sviluppo e pubblicazione dell’SDK iOS di MultiPay tramite CocoaPods, con documentazione di integrazione in Markdown.',
       'Automazione di build e rilasci di MultiPay e GastroPay con Fastlane, script Ruby / shell, Azure DevOps e GitHub Actions.',
     ],
   },
   ericsson: {
     role: 'Lead iOS Developer',
-    summary: 'Ho creato Mailim (Yaani Mail) per iPhone e iPad da zero.',
+    summary:
+      'Ho sviluppato Mailim (Yaani Mail) di Turkcell da zero con i team di design e ingegneria, usando un’unica base di codice offline-first per iPhone e iPad.',
     highlights: [
-      'Architettura offline-first condivisa tra iPhone e iPad.',
       'Collaborazione con i team di design e software su architettura, contratti API e UI / UX in Scrum.',
       'Swift 5, Objective-C, Realm e CocoaPods.',
     ],
@@ -585,26 +585,26 @@ const ar: Copy = {
     highlights: [
       'تنفيذ ميزات وإصلاح أخطاء في صوت / فيديو WebRTC والمزامنة الفورية والوصول دون اتصال.',
       'تنفيذ التشفير من طرف إلى طرف لبيانات التطبيق وملفات الوسائط.',
-      'بناء واجهة تعرض حالة العمليات وتتيح إعادة محاولة العمليات الفاشلة.',
+      'أضفت إعادة المحاولة تلقائيًا للعمليات الفاشلة عند تشغيل التطبيق مجددًا، وعرضت نتائجها للمستخدمين.',
       'المساهمة في الاختبارات الآلية وCI/CD ومراجعات الكود مع فرق المنتج والهندسة.',
     ],
   },
   inventiv: {
     role: 'قائد تطوير iOS وFlutter',
     summary:
-      'قدت تطوير iOS لتطبيقات MultiPay وGastroPay وBuddy Performance، وقدّمت Flutter عبر نماذج أولية وتقييم وتدريب.',
+      'بنيت نماذج أولية باستخدام Flutter لمقارنة إعادة استخدام الشيفرة وصيانتها بالتطوير الأصلي. أبقى الفريق على تطبيقين أصليين منفصلين لـ iOS وAndroid بسبب مخاوف بشأن الجاهزية للإنتاج.',
     highlights: [
-      'قيادة تطوير الجوال وتنسيق المهندسين وإرشاد أعضاء الفريق.',
-      'بناء نماذج Flutter أولية مع REST وFirebase وتخزين محلي آمن؛ ومقارنة BLoC / Cubit وProvider وRiverpod؛ وعرض المفاضلة بين الأصلي وFlutter وتدريب مطوّري iOS وAndroid.',
+      'اقترحت إبقاء إصدارات واجهة API متاحة بالتوازي خلال الانتقال، حتى لا يقطع تحديث إجباري للتطبيق عملية الدفع.',
+      'قدت تطوير تطبيقات MultiPay وGastroPay وBuddy Performance لنظام iOS ودرّبت مطوّري iOS وAndroid على Flutter.',
       'بناء ونشر MultiPay iOS SDK عبر CocoaPods مع توثيق للتكامل بصيغة Markdown.',
       'أتمتة بناء وإصدار MultiPay وGastroPay باستخدام Fastlane وسكربتات Ruby / shell وAzure DevOps وGitHub Actions.',
     ],
   },
   ericsson: {
     role: 'قائد تطوير iOS',
-    summary: 'بنيت Mailim (Yaani Mail) لـ iPhone وiPad من الصفر.',
+    summary:
+      'بنيت تطبيق Mailim (Yaani Mail) لشركة Turkcell من الصفر مع فريقي التصميم والهندسة، باستخدام قاعدة شيفرة واحدة لـ iPhone وiPad مصممة للعمل دون اتصال.',
     highlights: [
-      'تصميم بنية تعمل دون اتصال أولاً مشتركة بين iPhone وiPad.',
       'العمل مع فرق التصميم والبرمجيات على البنية وعقود API وUI / UX وفق Scrum.',
       'استخدام Swift 5 وObjective-C وRealm وCocoaPods.',
     ],
@@ -657,26 +657,26 @@ const ja: Copy = {
     highlights: [
       'WebRTC 音声 / 映像、リアルタイム同期、オフラインアクセスに関する機能実装と不具合修正。',
       'アプリデータとメディアファイルのエンドツーエンド暗号化を実装。',
-      '操作の状態を表示し、失敗した操作を再試行できる UI を構築。',
+      'アプリの再起動時に失敗した処理を自動で再試行し、その結果をユーザーに表示するようにしました。',
       'プロダクト・エンジニアリングと連携し、自動テスト、CI/CD、ピアレビューに貢献。',
     ],
   },
   inventiv: {
     role: 'iOS / Flutter リード開発者',
     summary:
-      'MultiPay、GastroPay、Buddy Performance の iOS 開発をリードし、プロトタイプ、評価、トレーニングを通じて Flutter を導入。',
+      'Flutter の試作を作り、コードの再利用と保守のしやすさをネイティブ開発と比較しました。本番運用への懸念があったため、チームは iOS と Android で別々のネイティブアプリを維持しました。',
     highlights: [
-      'モバイル開発をリードし、エンジニアの調整とメンターを担当。',
-      'REST API、Firebase、安全なローカルストレージを使った Flutter プロトタイプを作成。BLoC / Cubit・Provider・Riverpod を比較し、ネイティブと Flutter のトレードオフを提示して iOS / Android 開発者を育成。',
+      'アプリの強制アップデートで決済が中断されないよう、移行期間中は新旧の API バージョンを並行して使えるようにする案を提案しました。',
+      'MultiPay、GastroPay、Buddy Performance の iOS 開発をリードし、iOS と Android の開発者に Flutter の研修を行いました。',
       'MultiPay iOS SDK を構築し CocoaPods で公開。Markdown の導入ドキュメントも作成。',
       'MultiPay と GastroPay のビルドとリリースを Fastlane、Ruby / シェルスクリプト、Azure DevOps、GitHub Actions で自動化。',
     ],
   },
   ericsson: {
     role: 'iOS リード開発者',
-    summary: 'Mailim（Yaani Mail）を iPhone / iPad 向けにゼロから開発。',
+    summary:
+      'デザインと開発の両チームと協力し、Turkcell の Mailim（Yaani Mail）をゼロから開発しました。iPhone と iPad はオフラインファーストのコードベースを共有しています。',
     highlights: [
-      'iPhone と iPad で共有するオフラインファーストのアーキテクチャを設計。',
       'Scrum のもとデザイン・ソフトウェアチームと、アーキテクチャ、API 契約、UI / UX に取り組みました。',
       'Swift 5、Objective-C、Realm、CocoaPods を使用。',
     ],
@@ -728,26 +728,26 @@ const zh: Copy = {
     highlights: [
       '围绕 WebRTC 音视频、实时同步与离线访问实现功能并修复缺陷。',
       '为应用数据与媒体文件实现端到端加密。',
-      '构建显示操作状态并允许重试失败操作的界面。',
+      '我让应用在重新启动时自动重试失败的操作，并向用户显示处理结果。',
       '与产品和工程伙伴一起参与自动化测试、CI/CD 与代码评审。',
     ],
   },
   inventiv: {
     role: 'iOS 与 Flutter 技术负责人',
     summary:
-      '主导 MultiPay、GastroPay 和 Buddy Performance 的 iOS 开发，并通过原型、评估与培训引入 Flutter。',
+      '我用 Flutter 原型对比跨平台与原生开发在代码复用和维护上的差异。出于对生产环境就绪程度的顾虑，团队保留了独立的原生 iOS 和 Android 应用。',
     highlights: [
-      '主导移动端开发，协调工程师并指导团队成员。',
-      '使用 REST API、Firebase 与安全本地存储构建 Flutter 原型；比较 BLoC / Cubit、Provider 与 Riverpod；说明原生与 Flutter 的取舍，并培训 iOS 与 Android 开发者。',
+      '我建议在过渡期并行保留多个 API 版本，避免强制更新应用时中断结账。',
+      '我主导了 MultiPay、GastroPay 和 Buddy Performance 的 iOS 开发，并为 iOS 和 Android 开发人员提供 Flutter 培训。',
       '构建并通过 CocoaPods 发布 MultiPay iOS SDK，并编写 Markdown 集成文档。',
       '使用 Fastlane、Ruby / Shell 脚本、Azure DevOps 与 GitHub Actions 自动化 MultiPay 和 GastroPay 的构建与发布。',
     ],
   },
   ericsson: {
     role: 'iOS 技术负责人',
-    summary: '从零构建面向 iPhone 和 iPad 的 Mailim（Yaani Mail）。',
+    summary:
+      '我与设计和工程团队合作，从零开发了 Turkcell 的 Mailim（Yaani Mail）。iPhone 和 iPad 共用一套离线优先的代码。',
     highlights: [
-      '设计 iPhone 与 iPad 共享的离线优先架构。',
       '在 Scrum 流程中与设计和软件团队协作，处理架构、API 约定与 UI / UX。',
       '使用 Swift 5、Objective-C、Realm 与 CocoaPods。',
     ],
